@@ -1,0 +1,42 @@
+# Local development only — production deployments target Azure Container Apps / Kubernetes.
+services:
+  tess-dataset:
+    image: tess-dataset:${TESS_DATASET_IMAGE_TAG:-0.1.0-dev}
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "${TESS_DATASET_PORT:-8085}:8085"
+    environment:
+      SERVICE_NAME: ${SERVICE_NAME:-tess-dataset}
+      TESS_DATASET_HOST: 0.0.0.0
+      TESS_DATASET_PORT: 8085
+      TESS_DATASET_DATA_DIR: /app/data
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+      CORS_ALLOWED_ORIGINS: ${CORS_ALLOWED_ORIGINS:-}
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8085/healthz"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          cpus: "0.50"
+          memory: 256M
+        reservations:
+          cpus: "0.10"
+          memory: 64M
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - tess-local
+
+networks:
+  tess-local:
+    driver: bridge
