@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tess-dataset"
+version = "0.1.0"
+description = "Curated Swiss regulatory ground-truth datasets, validator, and read-only HTTP service for Tess — The Trusted Vaccine Navigator."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [
+  { name = "Tess Engineering" }
+]
+dependencies = []
+
+[project.scripts]
+tess-dataset-server = "tess_dataset.server:main"
+tess-dataset-validate = "tess_dataset.validator:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tess_dataset"]
