@@ -1,0 +1,962 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "tess_vaccine_clinical_rules",
+  "clocks": {
+    "frozen_date": "2026-12-02",
+    "eval_date": "2026-12-05",
+    "klv_effective_date": "2027-01-01"
+  },
+  "age_range_rule": {
+    "notation": "X–Y years",
+    "inclusive_upper_bound_formula": "Includes from the Xth birthday up to and including the day before the (Y+1)th birthday (age_years < Y + 1).",
+    "examples": [
+      {
+        "label": "11–19 years",
+        "meaning": "From 11th birthday up to the day before the 20th birthday (e.g., age 19 years 2 months is INCLUDED)."
+      },
+      {
+        "label": "11–14 years",
+        "meaning": "From 11th birthday up to the day before the 15th birthday."
+      },
+      {
+        "label": "25–64 years",
+        "meaning": "From 25th birthday up to the day before the 65th birthday."
+      }
+    ],
+    "source_ids": [
+      "D01",
+      "D02"
+    ],
+    "passage_ids": [
+      "D01-P01"
+    ]
+  },
+  "general_principles": {
+    "every_documented_dose_counts": {
+      "never_restart_interrupted_series": true,
+      "rule": "Every documented dose counts; complete only the missing doses regardless of time elapsed since the previous dose.",
+      "source_ids": [
+        "D01"
+      ],
+      "passage_ids": [
+        "D01-P03"
+      ]
+    },
+    "undocumented_or_oral_only_entries": {
+      "rule": "Unstamped oral self-reports (e.g., 'lt. Pat.') or illegible/smudged entries must not be guessed; surface via Booklet Relay for verification. Completely undocumented status triggers the Art. 4a Abs. 1bis KLV physician-order rule.",
+      "source_ids": [
+        "D01",
+        "D03"
+      ]
+    },
+    "klv_reimbursement_mechanics": {
+      "pharmacy_okp_min_age": 16,
+      "franchise_exempt": true,
+      "selbstbehalt_co_payment_percent": 10,
+      "occupational_indication_okp_covered": false,
+      "travel_indication_okp_covered": false,
+      "legal_basis": [
+        "Art. 12a Abs. 3 KLV",
+        "Art. 12a Abs. 4 KLV",
+        "Art. 4a Abs. 1 Bst. e KLV",
+        "Art. 4a Abs. 1bis KLV"
+      ],
+      "source_ids": [
+        "D02",
+        "D03"
+      ],
+      "passage_ids": [
+        "D02-P01",
+        "D03-P01"
+      ]
+    }
+  },
+  "federal_physician_order_triggers": [
+    {
+      "trigger_id": "immunodeficiency",
+      "legal_basis": "Art. 4a Abs. 1bis KLV",
+      "applies_to_pharmacy_okp": true,
+      "description": "Insured persons with congenital or acquired immunodeficiency (e.g., leukemia, lymphoma, HIV, chemotherapy, biologics/immunosuppressive therapy).",
+      "source_ids": [
+        "D03"
+      ]
+    },
+    {
+      "trigger_id": "unknown_vaccination_status",
+      "legal_basis": "Art. 4a Abs. 1bis KLV",
+      "applies_to_pharmacy_okp": true,
+      "description": "Insured persons with unknown vaccination status (missing vaccination booklet / no written documentation).",
+      "source_ids": [
+        "D01",
+        "D03"
+      ]
+    },
+    {
+      "trigger_id": "pregnancy",
+      "legal_basis": "Art. 4a Abs. 1bis KLV",
+      "applies_to_pharmacy_okp": true,
+      "description": "Vaccinations during pregnancy (applies to maternal dTpa, seasonal influenza, COVID-19, and maternal RSV Abrysvo for OKP coverage in pharmacy).",
+      "source_ids": [
+        "D02",
+        "D03"
+      ]
+    },
+    {
+      "trigger_id": "live_vaccine_first_dose",
+      "legal_basis": "Art. 4a Abs. 1bis KLV",
+      "applies_to_pharmacy_okp": true,
+      "description": "Live attenuated vaccines require medical screening and a physician order, especially for the first dose (e.g., MMR, varicella).",
+      "source_ids": [
+        "D03"
+      ]
+    },
+    {
+      "trigger_id": "post_exposure_non_tetanus",
+      "legal_basis": "Art. 4a Abs. 1bis KLV",
+      "applies_to_pharmacy_okp": true,
+      "tetanus_injury_complete_primary_exempt": true,
+      "description": "Post-exposure vaccinations require a physician order EXCEPT tetanus prophylaxis after injury in persons with a completed primary tetanus series.",
+      "source_ids": [
+        "D03"
+      ]
+    },
+    {
+      "trigger_id": "dtp_primary_catchup_lt3",
+      "legal_basis": "Art. 4a Abs. 1bis KLV",
+      "applies_to_pharmacy_okp": true,
+      "description": "Catch-up of incomplete basic immunisation (<3 documented doses) against diphtheria, tetanus, and/or poliomyelitis requires a physician order.",
+      "source_ids": [
+        "D03"
+      ]
+    },
+    {
+      "trigger_id": "mpox",
+      "legal_basis": "Art. 4a Abs. 1bis KLV",
+      "applies_to_pharmacy_okp": true,
+      "description": "Mpox vaccination (not on SL; distributed via cantonal channels with medical indication).",
+      "source_ids": [
+        "D03"
+      ]
+    },
+    {
+      "trigger_id": "age_under_16",
+      "legal_basis": "Art. 4a Abs. 1 Bst. e KLV & Cantonal Law",
+      "applies_to_pharmacy_okp": true,
+      "description": "Persons aged under 16 years are outside pharmacy vaccination competence and pharmacy OKP coverage; refer to pediatrician/physician.",
+      "source_ids": [
+        "D03",
+        "T01"
+      ]
+    }
+  ],
+  "core_vaccines": [
+    {
+      "vaccine_id": "influenza",
+      "group": "core",
+      "display_name": "Seasonal Influenza",
+      "is_live_vaccine": false,
+      "recommendation_category": "zielgruppen_risikogruppen",
+      "target_groups": [
+        "Adults aged >=65 years (high-dose vaccine Efluelda preferred for >=75y and 65–74y with an additional risk factor, D01 fn 18)",
+        "Pregnant women (any trimester) and postpartum women <=4 weeks after delivery",
+        "Premature infants from 6 months for first 2 winters",
+        "Persons aged >=6 months with chronic cardiac, pulmonary, metabolic/diabetes, renal, hepatic, neurological, or immunodeficient conditions",
+        "Household/healthcare contacts of at-risk persons and infants <6 months"
+      ],
+      "healthy_adult_lt65_status": "optional",
+      "schedule": {
+        "adult_doses_per_season": 1,
+        "season_window": "Mid-October through winter (annual seasonal formulation)",
+        "min_interval_days": null
+      },
+      "okp_coverage": {
+        "covered_for_recommended_medical_groups": true,
+        "covered_for_healthy_lt65_without_risk": false,
+        "covered_for_occupational_only": false,
+        "klv_section": "D02 §4.12"
+      },
+      "clinical_nuances": [
+        "Annual seasonal formulation required each autumn/winter; prior season vaccination (e.g., Oct/Nov 2025) means the 2026/27 seasonal booster is due on 2026-12-05.",
+        "High-dose quadrivalent/trivalent inactivated influenza vaccine is preferentially recommended and reimbursed for all adults >=75y and for 65–74y with chronic risk factors.",
+        "Healthy adults <65y without medical risk factors may still choose seasonal influenza vaccination in pharmacies where cantonally allowed, but on a self-pay/employer basis (not OKP)."
+      ],
+      "source_ids": [
+        "D01",
+        "D02",
+        "D03",
+        "T01"
+      ],
+      "passage_ids": [
+        "D01-P09",
+        "D02-P03"
+      ]
+    },
+    {
+      "vaccine_id": "covid19",
+      "group": "core",
+      "display_name": "COVID-19 (mRNA / Protein Subunit)",
+      "is_live_vaccine": false,
+      "recommendation_category": "zielgruppen_risikogruppen",
+      "target_groups": [
+        "Adults aged >=65 years",
+        "Pregnant women from the 2nd trimester (or 1st trimester if maternal chronic risk)",
+        "Persons aged >=16 years with Trisomy 21",
+        "Persons aged >=6 months with specific severe chronic diseases or severe immunodeficiency"
+      ],
+      "healthy_adult_lt65_status": "not_recommended",
+      "schedule": {
+        "seasonal_doses": 1,
+        "season_window": "Autumn / winter",
+        "min_interval_months_since_last_dose_or_infection": 6
+      },
+      "okp_coverage": {
+        "covered_for_recommended_medical_groups": true,
+        "covered_for_healthy_lt65_without_risk": false,
+        "klv_section": "D02 §4.19"
+      },
+      "clinical_nuances": [
+        "Healthy adults aged <65 years without risk factors have NO recommendation for COVID-19 vaccination in 2026/27 and NO OKP coverage.",
+        "Minimum 6 months since the previous COVID-19 vaccine dose or confirmed SARS-CoV-2 infection."
+      ],
+      "source_ids": [
+        "D01",
+        "D02",
+        "D03",
+        "T01"
+      ],
+      "passage_ids": [
+        "D01-P09",
+        "D02-P03"
+      ]
+    },
+    {
+      "vaccine_id": "fsme",
+      "group": "core",
+      "display_name": "TBE / FSME (Tick-Borne Encephalitis)",
+      "is_live_vaccine": false,
+      "recommendation_category": "risikogruppen_exposition",
+      "target_groups": [
+        "All persons aged >=3 years living in or exposed to tick habitats in Switzerland EXCEPT Canton Ticino (TI)"
+      ],
+      "ticino_exception": "Canton Ticino (TI) is the only Swiss canton not classified as an FSME risk area; TI residents without exposure outside TI do not routinely need FSME vaccination.",
+      "schedule": {
+        "primary_doses": 3,
+        "primary_intervals_months": [
+          0,
+          1,
+          6
+        ],
+        "primary_dose3_window_months": [
+          5,
+          12
+        ],
+        "booster_interval_years": 10,
+        "incomplete_2_doses_rule": "Catch up Dose 3 immediately (never restart the 3-dose primary series!), then booster every 10 years."
+      },
+      "okp_coverage": {
+        "covered_for_recommended_exposure_in_ch": true,
+        "covered_for_pure_foreign_travel_only": false,
+        "klv_section": "D02 §4.11"
+      },
+      "clinical_nuances": [
+        "Booster interval is strictly every 10 years after completed 3-dose primary series (or after last booster).",
+        "If only 2 doses are documented (e.g., 2020), administer Dose 3 to complete primary immunisation — do NOT restart at Dose 1."
+      ],
+      "source_ids": [
+        "D01",
+        "D02",
+        "D03",
+        "T01"
+      ],
+      "passage_ids": [
+        "D01-P03",
+        "D01-P08",
+        "D02-P03"
+      ]
+    },
+    {
+      "vaccine_id": "herpes_zoster",
+      "group": "core",
+      "display_name": "Herpes Zoster / Shingles (Adjuvanted Subunit Shingrix)",
+      "is_live_vaccine": false,
+      "recommendation_category": "ergaenzend_und_risikogruppen",
+      "target_groups": [
+        "All adults aged >=65 years (supplementary vaccination)",
+        "Patients aged >=50 years with current or upcoming immunodeficiency",
+        "Patients aged >=18 years with severe immunosuppression"
+      ],
+      "schedule": {
+        "total_doses": 2,
+        "standard_interval_months": 2,
+        "min_interval_months": 1,
+        "immunodeficient_interval_months": [
+          1,
+          2
+        ],
+        "routine_booster_after_2_doses": null
+      },
+      "okp_coverage": {
+        "covered_for_age_ge65": true,
+        "covered_for_immunodeficient_ge50_or_severe_ge18": true,
+        "covered_for_healthy_lt65": false,
+        "klv_section": "D02 §4.16"
+      },
+      "clinical_nuances": [
+        "Recommended interval between Dose 1 and Dose 2 of Shingrix is 2 months (minimum interval 1 month).",
+        "In Canton Neuchâtel (NE), cantonal law (arrêté 05.09.2023) restricts pharmacy administration to age >=65 years (cantonal text prevails over pharmaSuisse 16+).",
+        "In Canton Vaud (VD), pharmacies may administer follow-up doses only (Dose 2 after physician Dose 1)."
+      ],
+      "source_ids": [
+        "D01",
+        "D02",
+        "D03",
+        "T01"
+      ],
+      "passage_ids": [
+        "D01-P05",
+        "D02-P03",
+        "D04-P01"
+      ]
+    },
+    {
+      "vaccine_id": "dtpa",
+      "group": "core",
+      "display_name": "Diphtheria-Tetanus-Pertussis Booster (± Polio IPV)",
+      "is_live_vaccine": false,
+      "recommendation_category": "basisimpfung",
+      "target_groups": [
+        "All adults: routine dT boosters at ages 25 (as dTpa), 45, 65, and every 10 years thereafter",
+        "Pertussis (dTpa): 1 dose at age 25, in every pregnancy (>=13 GW, ideally 13–26 GW), and for regular contact with infants <6 months if last pertussis dose >=10 years ago",
+        "Polio (IPV): completed childhood/adult primary series (4–5 childhood doses or 3 adult doses); further IPV boosters only for exposure/travel risk"
+      ],
+      "schedule": {
+        "adult_primary_min_doses": 3,
+        "booster_interval_by_age_at_previous_dose": {
+          "16_to_24_years": 10,
+          "25_to_64_years": 20,
+          "ge_65_years": 10,
+          "immunodeficient_any_adult_age": 10
+        },
+        "tetanus_post_injury_booster_years": {
+          "clean_minor_wound": 20,
+          "dirty_or_severe_wound_lt65": 10,
+          "dirty_or_severe_wound_ge65": 5
+        },
+        "unknown_status_protocol": "1 dose dTpa(-IPV) + anti-tetanus toxoid IgG serology 4 weeks later (D01 Table 4); requires physician order for OKP in pharmacy."
+      },
+      "okp_coverage": {
+        "covered_for_primary_and_age_boosters": true,
+        "covered_for_pertussis_at_25_pregnancy_or_direct_household_infant_lt6m": true,
+        "covered_for_pertussis_indirect_infant_contact_only": false,
+        "klv_section": "D02 §4.1–§4.3"
+      },
+      "clinical_nuances": [
+        "CRITICAL: The 10- vs 20-year booster interval is determined by the patient's AGE AT ADMINISTRATION of the previous dT/dTpa dose (e.g., dose at age 25 -> +20y = age 45; dose at age 61 -> +20y = age 81; dose at age 66 -> +10y = age 76).",
+        "Monovalent/bivalent dT vaccine without pertussis or polio is currently unavailable in Switzerland (D01 p. 7 fn 13); use dTpa or dT-IPV.",
+        "In Cantons FR and VD, Polio (IPV) is NOT allowed in pharmacies (no dTpa-IPV or dT-IPV combination).",
+        "Pertussis vaccination solely for indirect/non-household contact with infants <6m is NOT covered by OKP (D02 §4.2)."
+      ],
+      "source_ids": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "T01"
+      ],
+      "passage_ids": [
+        "D01-P02",
+        "D01-P03",
+        "D02-P02",
+        "D03-P01",
+        "D04-P01"
+      ]
+    },
+    {
+      "vaccine_id": "pneumococcal",
+      "group": "core",
+      "display_name": "Pneumococcal Conjugate Vaccine (PCV20 / PCV21)",
+      "is_live_vaccine": false,
+      "recommendation_category": "ergaenzend_und_risikogruppen",
+      "target_groups": [
+        "All adults aged >=65 years (supplementary vaccination: 1 single PCV dose)",
+        "Persons aged 2 months to 64 years with defined chronic heart/lung/liver/kidney disease, diabetes, cochlear implant, CSF leak, asplenia, or immunodeficiency"
+      ],
+      "schedule": {
+        "adult_pcv_doses": 1,
+        "min_interval_months_after_prior_ppv23": 12,
+        "ppv23_counts_as_pcv": false
+      },
+      "okp_coverage": {
+        "covered_for_age_ge65": true,
+        "covered_for_medical_risk_groups": true,
+        "covered_after_prior_ppv23": true,
+        "klv_section": "D02 §4.8"
+      },
+      "clinical_nuances": [
+        "Prior Pneumovax 23 (PPV23, polysaccharide vaccine) does NOT count as conjugate PCV immunisation! Adults >=65y with prior PPV23 need 1 dose of higher-valent PCV >=12 months after PPV23.",
+        "In Canton Neuchâtel (NE), pneumococcal vaccination is NOT on the cantonal pharmacy list despite pharmaSuisse showing it as allowed — cantonal law prevails -> refer to a doctor."
+      ],
+      "source_ids": [
+        "D01",
+        "D02",
+        "D03",
+        "T01"
+      ],
+      "passage_ids": [
+        "D01-P06",
+        "D02-P03",
+        "D04-P01"
+      ]
+    },
+    {
+      "vaccine_id": "meningococcal",
+      "group": "core",
+      "display_name": "Meningococcal (MCV-ACWY + 4CMenB Bexsero)",
+      "is_live_vaccine": false,
+      "recommendation_category": "ergaenzend_und_risikogruppen",
+      "target_groups": [
+        "Adolescents and young adults aged 11–19 years (inclusive up to the day before the 20th birthday): 1 dose MCV-ACWY + 2 doses 4CMenB",
+        "Children (3–18 months) and persons with complement deficiency, asplenia, laboratory exposure, or epidemic/travel risk"
+      ],
+      "schedule": {
+        "mcv_acwy_doses_11_to_19y": 1,
+        "menb_4cmenb_doses_11_to_19y": 2,
+        "menb_min_interval_months_16_to_19y": 1,
+        "menb_standard_interval_months": [
+          1,
+          2
+        ],
+        "age_cutoff_exclusive_years": 20
+      },
+      "okp_coverage": {
+        "covered_for_age_11_to_19y_lt_20th_birthday": true,
+        "covered_for_medical_risk_groups": true,
+        "covered_for_travel_only": false,
+        "klv_section": "D02 §4.9–§4.10"
+      },
+      "clinical_nuances": [
+        "11–19 years includes age 19 up to the day before the 20th birthday (D01 p. 8, D02 p. 3).",
+        "Both MCV-ACWY (e.g., Menveo, MenQuadfi: 1 dose) and Group B (Bexsero: 2 doses >=1 month apart) are independently recommended and OKP-reimbursed before the 20th birthday.",
+        "Cantonal restrictions matter sharply: in VD, NE, AG, FR, GL, JU, SG, meningococcal vaccination is NOT in the cantonal pharmacy list -> refer to a doctor ('a doctor is needed for this case')."
+      ],
+      "source_ids": [
+        "D01",
+        "D02",
+        "D03",
+        "T01"
+      ],
+      "passage_ids": [
+        "D01-P01",
+        "D01-P07",
+        "D02-P03",
+        "D04-P01"
+      ]
+    },
+    {
+      "vaccine_id": "rsv",
+      "group": "core",
+      "display_name": "Respiratory Syncytial Virus (RSV — Abrysvo / Arexvy / mResvia)",
+      "is_live_vaccine": false,
+      "recommendation_category": "maternal_und_ergaenzend_erwachsene",
+      "target_groups": [
+        "Maternal vaccination: pregnant women at 32+0 to 36+0 weeks gestation with expected delivery between October and March (Abrysvo only, >=14 days before birth)",
+        "Older adults: all adults aged >=75 years (1 single dose before RSV season, supplementary recommendation per D05)",
+        "Adult risk groups: adults aged 60–74 years (and 18–59 years with severe immunodeficiency) at increased risk of severe RSV disease"
+      ],
+      "schedule": {
+        "doses": 1,
+        "maternal_gestational_weeks_window": [
+          "32+0",
+          "36+0"
+        ],
+        "maternal_due_date_months": [
+          "October",
+          "November",
+          "December",
+          "January",
+          "February",
+          "March"
+        ]
+      },
+      "okp_coverage": {
+        "covered_for_maternal_abrysvo_32_to_36_ssw": true,
+        "physician_order_required_for_maternal_in_pharmacy": true,
+        "covered_for_adults_ge75_or_adult_risk_groups": false,
+        "adult_funding_note": "NOT reimbursed by basic health insurance (OKP) per D02 §4.20 p. 21 and D05 p. 10 — self-pay or supplemental insurance only.",
+        "klv_section": "D02 §4.20"
+      },
+      "clinical_nuances": [
+        "CRITICAL SPLIT: Maternal Abrysvo (32–36 SSW, Oct–Mar due date) IS OKP-covered, but pregnancy triggers Art. 4a Abs. 1bis KLV so pharmacy administration requires a physician order.",
+        "CRITICAL SPLIT: Adult RSV (>=75y and 60–74y/18–59y high-risk) IS clinically recommended (D05) and can be given without prescription in the 11 cantons allowing RSV (BE, BL, BS, GE, LU, NW, SO, SZ, TI, VS, ZH), but is NOT covered by OKP!"
+      ],
+      "source_ids": [
+        "D02",
+        "D03",
+        "D05",
+        "T01"
+      ],
+      "passage_ids": [
+        "D02-P04",
+        "D03-P01",
+        "D05-P01"
+      ]
+    }
+  ],
+  "bonus_vaccines": [
+    {
+      "vaccine_id": "mmr",
+      "group": "bonus",
+      "display_name": "Measles, Mumps, Rubella (MMR)",
+      "is_live_vaccine": true,
+      "target_groups": [
+        "All children (9m, 12m) and non-immune adults born after 1963 (born >=1964)"
+      ],
+      "schedule": {
+        "doses": 2,
+        "min_interval_months": 1,
+        "born_before_1964_presumed_immune": true
+      },
+      "contraindications": [
+        "Pregnancy",
+        "Severe immunosuppression"
+      ],
+      "okp_coverage": {
+        "covered": true,
+        "physician_order_required_in_pharmacy": true,
+        "klv_section": "D02 §4.4 & D03 Art. 4a Abs. 1bis (live vaccine)"
+      },
+      "source_ids": [
+        "D01",
+        "D02",
+        "D03"
+      ]
+    },
+    {
+      "vaccine_id": "varicella",
+      "group": "bonus",
+      "display_name": "Varicella (Chickenpox)",
+      "is_live_vaccine": true,
+      "target_groups": [
+        "Children (9m, 12m) and non-immune persons aged 11 months to <40 years without history of varicella or 2 documented doses"
+      ],
+      "schedule": {
+        "doses": 2,
+        "min_interval_months": 1,
+        "age_cutoff_exclusive_years": 40
+      },
+      "contraindications": [
+        "Pregnancy",
+        "Severe immunosuppression"
+      ],
+      "okp_coverage": {
+        "covered": true,
+        "physician_order_required_in_pharmacy": true,
+        "klv_section": "D02 §4.5 & D03 Art. 4a Abs. 1bis (live vaccine)"
+      },
+      "source_ids": [
+        "D01",
+        "D02",
+        "D03"
+      ]
+    },
+    {
+      "vaccine_id": "hepatitis_b",
+      "group": "bonus",
+      "display_name": "Hepatitis B (HBV)",
+      "is_live_vaccine": false,
+      "target_groups": [
+        "Infants (hexavalent), adolescents 11–15y catch-up, and adults of any age wishing protection or in medical/social risk groups (without upper age limit)"
+      ],
+      "schedule": {
+        "standard_adult_doses": 3,
+        "standard_intervals_months": [
+          0,
+          1,
+          6
+        ],
+        "adolescent_11_to_15y_adult_formulation_doses": 2,
+        "adolescent_intervals_months": [
+          0,
+          6
+        ],
+        "infancy_hexavalent_doses": [
+          3,
+          4
+        ]
+      },
+      "okp_coverage": {
+        "covered_for_basic_catchup_and_medical_risk": true,
+        "covered_for_occupational_only": false,
+        "klv_section": "D02 §4.6"
+      },
+      "source_ids": [
+        "D01",
+        "D02"
+      ]
+    },
+    {
+      "vaccine_id": "hepatitis_a",
+      "group": "bonus",
+      "display_name": "Hepatitis A (HAV)",
+      "is_live_vaccine": false,
+      "target_groups": [
+        "Medical/epidemiological risk groups (chronic liver disease, MSM, IVDU) and travellers to endemic countries"
+      ],
+      "schedule": {
+        "monovalent_doses": 2,
+        "monovalent_intervals_months": [
+          0,
+          6
+        ],
+        "twinrix_combined_doses": 3,
+        "twinrix_intervals_months": [
+          0,
+          1,
+          6
+        ]
+      },
+      "okp_coverage": {
+        "covered_for_medical_risk_groups": true,
+        "covered_for_travel_or_occupational_only": false,
+        "klv_section": "D02 §4.13"
+      },
+      "source_ids": [
+        "D01",
+        "D02"
+      ]
+    },
+    {
+      "vaccine_id": "hpv",
+      "group": "bonus",
+      "display_name": "Human Papillomavirus (HPV9 — Gardasil 9)",
+      "is_live_vaccine": false,
+      "target_groups": [
+        "Basic/catch-up for all adolescents/young adults 11–19y; supplementary for 20–26y (<27th birthday)"
+      ],
+      "schedule": {
+        "doses_if_dose1_before_15th_birthday": 2,
+        "intervals_lt15y_months": [
+          0,
+          6
+        ],
+        "doses_if_dose1_from_15th_birthday_or_immunodeficient": 3,
+        "intervals_ge15y_months": [
+          0,
+          2,
+          6
+        ],
+        "age_cutoff_exclusive_years": 27
+      },
+      "okp_coverage": {
+        "covered_11_to_26y_within_cantonal_program_or_art12a": true,
+        "covered_ge27y": false,
+        "klv_section": "D02 §4.7"
+      },
+      "source_ids": [
+        "D01",
+        "D02"
+      ]
+    },
+    {
+      "vaccine_id": "rabies",
+      "group": "bonus",
+      "display_name": "Rabies (Tollwut)",
+      "is_live_vaccine": false,
+      "target_groups": [
+        "Post-exposure prophylaxis after animal bite/scratch in endemic context or bat exposure; pre-exposure for occupational/travel risk"
+      ],
+      "schedule": {
+        "pre_exposure_doses": 2,
+        "pre_exposure_days": [
+          0,
+          7
+        ],
+        "post_exposure_requires_immediate_medical_care": true
+      },
+      "okp_coverage": {
+        "covered_for_post_exposure_with_physician_order": true,
+        "covered_for_travel_or_occupational_pre_exposure": false,
+        "klv_section": "D02 §4.14 & D03 Art. 4a Abs. 1bis"
+      },
+      "source_ids": [
+        "D01",
+        "D02",
+        "D03"
+      ]
+    }
+  ],
+  "brand_to_vaccine_map": {
+    "Boostrix": {
+      "vaccine_ids": [
+        "dtpa"
+      ],
+      "has_pertussis": true,
+      "has_polio_ipv": false
+    },
+    "Boostrix Polio": {
+      "vaccine_ids": [
+        "dtpa"
+      ],
+      "has_pertussis": true,
+      "has_polio_ipv": true
+    },
+    "Td-pur": {
+      "vaccine_ids": [
+        "dtpa"
+      ],
+      "has_pertussis": false,
+      "has_polio_ipv": false
+    },
+    "Revaxis": {
+      "vaccine_ids": [
+        "dtpa"
+      ],
+      "has_pertussis": false,
+      "has_polio_ipv": true
+    },
+    "Infanrix hexa": {
+      "vaccine_ids": [
+        "dtpa",
+        "hepatitis_b"
+      ],
+      "has_pertussis": true,
+      "has_polio_ipv": true
+    },
+    "Infanrix DTPa-IPV": {
+      "vaccine_ids": [
+        "dtpa"
+      ],
+      "has_pertussis": true,
+      "has_polio_ipv": true
+    },
+    "DiTePer + Polio": {
+      "vaccine_ids": [
+        "dtpa"
+      ],
+      "has_pertussis": true,
+      "has_polio_ipv": true
+    },
+    "DiTe Per Polio": {
+      "vaccine_ids": [
+        "dtpa"
+      ],
+      "has_pertussis": true,
+      "has_polio_ipv": true
+    },
+    "DiTe Polio": {
+      "vaccine_ids": [
+        "dtpa"
+      ],
+      "has_pertussis": false,
+      "has_polio_ipv": true
+    },
+    "DTP-Polio": {
+      "vaccine_ids": [
+        "dtpa"
+      ],
+      "has_pertussis": true,
+      "has_polio_ipv": true
+    },
+    "DTPa-IPV": {
+      "vaccine_ids": [
+        "dtpa"
+      ],
+      "has_pertussis": true,
+      "has_polio_ipv": true
+    },
+    "dT": {
+      "vaccine_ids": [
+        "dtpa"
+      ],
+      "has_pertussis": false,
+      "has_polio_ipv": false
+    },
+    "Td": {
+      "vaccine_ids": [
+        "dtpa"
+      ],
+      "has_pertussis": false,
+      "has_polio_ipv": false
+    },
+    "FSME-Immun": {
+      "vaccine_ids": [
+        "fsme"
+      ]
+    },
+    "Encepur": {
+      "vaccine_ids": [
+        "fsme"
+      ]
+    },
+    "Encepur N": {
+      "vaccine_ids": [
+        "fsme"
+      ]
+    },
+    "Shingrix": {
+      "vaccine_ids": [
+        "herpes_zoster"
+      ],
+      "vaccine_subtype": "subunit"
+    },
+    "Zostavax": {
+      "vaccine_ids": [
+        "herpes_zoster"
+      ],
+      "vaccine_subtype": "live_legacy"
+    },
+    "Vaxigrip": {
+      "vaccine_ids": [
+        "influenza"
+      ],
+      "high_dose": false
+    },
+    "Vaxigrip Tetra": {
+      "vaccine_ids": [
+        "influenza"
+      ],
+      "high_dose": false
+    },
+    "Efluelda": {
+      "vaccine_ids": [
+        "influenza"
+      ],
+      "high_dose": true
+    },
+    "Comirnaty": {
+      "vaccine_ids": [
+        "covid19"
+      ]
+    },
+    "Spikevax": {
+      "vaccine_ids": [
+        "covid19"
+      ]
+    },
+    "Pneumovax 23": {
+      "vaccine_ids": [
+        "pneumococcal"
+      ],
+      "vaccine_subtype": "PPV23_polysaccharide",
+      "counts_as_pcv": false
+    },
+    "Prevenar 20": {
+      "vaccine_ids": [
+        "pneumococcal"
+      ],
+      "vaccine_subtype": "PCV20_conjugate",
+      "counts_as_pcv": true
+    },
+    "Vaxneuvance": {
+      "vaccine_ids": [
+        "pneumococcal"
+      ],
+      "vaccine_subtype": "PCV15_conjugate",
+      "counts_as_pcv": true
+    },
+    "Capvaxive": {
+      "vaccine_ids": [
+        "pneumococcal"
+      ],
+      "vaccine_subtype": "PCV21_conjugate",
+      "counts_as_pcv": true
+    },
+    "Menveo": {
+      "vaccine_ids": [
+        "meningococcal"
+      ],
+      "serogroup": "ACWY_conjugate"
+    },
+    "MenQuadfi": {
+      "vaccine_ids": [
+        "meningococcal"
+      ],
+      "serogroup": "ACWY_conjugate"
+    },
+    "Mencevax ACWY": {
+      "vaccine_ids": [
+        "meningococcal"
+      ],
+      "serogroup": "ACWY_polysaccharide_legacy"
+    },
+    "Bexsero": {
+      "vaccine_ids": [
+        "meningococcal"
+      ],
+      "serogroup": "B_4CMenB"
+    },
+    "Abrysvo": {
+      "vaccine_ids": [
+        "rsv"
+      ],
+      "maternal_approved": true
+    },
+    "Arexvy": {
+      "vaccine_ids": [
+        "rsv"
+      ],
+      "maternal_approved": false
+    },
+    "mResvia": {
+      "vaccine_ids": [
+        "rsv"
+      ],
+      "maternal_approved": false
+    },
+    "Priorix": {
+      "vaccine_ids": [
+        "mmr"
+      ]
+    },
+    "MMR-II": {
+      "vaccine_ids": [
+        "mmr"
+      ]
+    },
+    "MMR": {
+      "vaccine_ids": [
+        "mmr"
+      ]
+    },
+    "Varilrix": {
+      "vaccine_ids": [
+        "varicella"
+      ]
+    },
+    "Varivax": {
+      "vaccine_ids": [
+        "varicella"
+      ]
+    },
+    "Engerix-B 20": {
+      "vaccine_ids": [
+        "hepatitis_b"
+      ]
+    },
+    "Twinrix 720/20": {
+      "vaccine_ids": [
+        "hepatitis_a",
+        "hepatitis_b"
+      ]
+    },
+    "Havrix 1440": {
+      "vaccine_ids": [
+        "hepatitis_a"
+      ]
+    },
+    "Gardasil 9": {
+      "vaccine_ids": [
+        "hpv"
+      ]
+    },
+    "Rabipur": {
+      "vaccine_ids": [
+        "rabies"
+      ]
+    },
+    "Dukoral": {
+      "vaccine_ids": [],
+      "travel_only_vaccine": "cholera_etec_oral"
+    }
+  }
+}

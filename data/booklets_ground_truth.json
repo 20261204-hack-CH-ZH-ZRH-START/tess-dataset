@@ -1,0 +1,1925 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "tess_booklets_ground_truth",
+  "clocks": {
+    "frozen_date": "2026-12-02",
+    "eval_date": "2026-12-05",
+    "klv_effective_date": "2027-01-01"
+  },
+  "status_taxonomy": [
+    "up_to_date",
+    "booster_due",
+    "catch_up_needed",
+    "optional",
+    "not_recommended"
+  ],
+  "counts": {
+    "booklets": 5,
+    "total_entries": 68,
+    "total_booklet_relay_hypotheses": 5
+  },
+  "booklets": [
+    {
+      "booklet_id": "B1",
+      "source_ids": [
+        "B1.1",
+        "B1.2",
+        "B1.3"
+      ],
+      "files": [
+        "B1_Meier_p1-2.jpg",
+        "B1_Meier_p3-4.jpg",
+        "B1_Meier_p5-6.jpg"
+      ],
+      "language": "DE",
+      "patient": {
+        "family_name": "Meier",
+        "given_name": "Laura",
+        "full_name": "Laura Meier",
+        "aliases": [
+          "Anna Meier"
+        ],
+        "dob": "1992-03-14",
+        "dob_raw": "14.03.1992",
+        "age_years_on_eval_date": 34,
+        "sex": "F",
+        "address": "Hardstrasse 117, 8003 Zürich",
+        "canton": "ZH",
+        "allergies_raw": null,
+        "risk_factors_documented": []
+      },
+      "entries": [
+        {
+          "entry_id": "B1-E01",
+          "page": 2,
+          "section": "Diphtherie · Tetanus · Pertussis · Poliomyelitis",
+          "date_raw": "16.6.92",
+          "date_iso": "1992-06-16",
+          "vaccine_raw": "DiTePer + Polio",
+          "vaccine_ids": [
+            "dtpa"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "Dr. med. R. Hohlweg, 8046 Zürich",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B1-E02",
+          "page": 2,
+          "section": "Diphtherie · Tetanus · Pertussis · Poliomyelitis",
+          "date_raw": "20.8.92",
+          "date_iso": "1992-08-20",
+          "vaccine_raw": "DiTePer + Polio",
+          "vaccine_ids": [
+            "dtpa"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "Dr. med. R. Hohlweg, 8046 Zürich",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B1-E03",
+          "page": 2,
+          "section": "Diphtherie · Tetanus · Pertussis · Poliomyelitis",
+          "date_raw": "22.10.92",
+          "date_iso": "1992-10-22",
+          "vaccine_raw": "DiTePer + Polio",
+          "vaccine_ids": [
+            "dtpa"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "Dr. med. R. Hohlweg, 8046 Zürich",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B1-E04",
+          "page": 2,
+          "section": "Diphtherie · Tetanus · Pertussis · Poliomyelitis",
+          "date_raw": "5.11.93",
+          "date_iso": "1993-11-05",
+          "vaccine_raw": "DTP-Polio",
+          "vaccine_ids": [
+            "dtpa"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "Dr. med. R. Hohlweg, 8046 Zürich",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B1-E05",
+          "page": 2,
+          "section": "Diphtherie · Tetanus · Pertussis · Poliomyelitis",
+          "date_raw": "12.9.97",
+          "date_iso": "1997-09-12",
+          "vaccine_raw": "DTPa-IPV",
+          "vaccine_ids": [
+            "dtpa"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "Dr. med. R. Hohlweg, 8046 Zürich",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B1-E06",
+          "page": 2,
+          "section": "Diphtherie · Tetanus · Pertussis · Poliomyelitis",
+          "date_raw": "03.10.2006",
+          "date_iso": "2006-10-03",
+          "vaccine_raw": "dT",
+          "vaccine_ids": [
+            "dtpa"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "Dr. med. R. Hohlweg, 8046 Zürich",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B1-E07",
+          "page": 2,
+          "section": "Diphtherie · Tetanus · Pertussis · Poliomyelitis",
+          "date_raw": "22.05.2017",
+          "date_iso": "2017-05-22",
+          "vaccine_raw": "Boostrix® dTpa",
+          "vaccine_ids": [
+            "dtpa"
+          ],
+          "lot": "AC37B514BA",
+          "expiry": "11.2018",
+          "provider": "Dr. med. Annina Brunner, 8008 Zürich",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B1-E08",
+          "page": 3,
+          "section": "Masern · Mumps · Röteln",
+          "date_raw": "28.5.93",
+          "date_iso": "1993-05-28",
+          "vaccine_raw": "MMR-II",
+          "vaccine_ids": [
+            "mmr"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "Dr. med. R. Hohlweg, 8046 Zürich",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B1-E09",
+          "page": 3,
+          "section": "Masern · Mumps · Röteln",
+          "date_raw": "12.9.97",
+          "date_iso": "1997-09-12",
+          "vaccine_raw": "MMR",
+          "vaccine_ids": [
+            "mmr"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "Dr. med. R. Hohlweg, 8046 Zürich",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B1-E10",
+          "page": 4,
+          "section": "FSME",
+          "date_raw": "3.4.15",
+          "date_iso": "2015-04-03",
+          "vaccine_raw": "FSME-Immun® 0,5 ml Erwachsene",
+          "vaccine_ids": [
+            "fsme"
+          ],
+          "lot": "VR2Q41",
+          "expiry": "08.2016",
+          "provider": "Dr. med. Annina Brunner, 8008 Zürich",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B1-E11",
+          "page": 4,
+          "section": "FSME",
+          "date_raw": "08.05.2015",
+          "date_iso": "2015-05-08",
+          "vaccine_raw": "FSME-Immun® 0,5 ml Erwachsene",
+          "vaccine_ids": [
+            "fsme"
+          ],
+          "lot": "VR2Q41",
+          "expiry": "08.2016",
+          "provider": "Dr. med. Annina Brunner, 8008 Zürich",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B1-E12",
+          "page": 4,
+          "section": "FSME",
+          "date_raw": "19.1.16",
+          "date_iso": "2016-01-19",
+          "vaccine_raw": "FSME Immun",
+          "vaccine_ids": [
+            "fsme"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "Dr. med. Annina Brunner, 8008 Zürich",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B1-E13",
+          "page": 5,
+          "section": "Andere Impfungen",
+          "date_raw": "14.6.2004",
+          "date_iso": "2004-06-14",
+          "vaccine_raw": "Engerix®-B 20 Hepatitis B",
+          "vaccine_ids": [
+            "hepatitis_b"
+          ],
+          "lot": "AHBVB611AE",
+          "expiry": "02.2006",
+          "provider": "Dr. med. R. Hohlweg, 8046 Zürich",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B1-E14",
+          "page": 5,
+          "section": "Andere Impfungen",
+          "date_raw": "13.12.2004",
+          "date_iso": "2004-12-13",
+          "vaccine_raw": "Engerix®-B 20 Hepatitis B",
+          "vaccine_ids": [
+            "hepatitis_b"
+          ],
+          "lot": "AHBVB698AB",
+          "expiry": "07.2006",
+          "provider": "Dr. med. R. Hohlweg, 8046 Zürich",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B1-E15",
+          "page": 5,
+          "section": "Andere Impfungen",
+          "date_raw": "12.06.21",
+          "date_iso": "2021-06-12",
+          "vaccine_raw": "Comirnaty Ch. FE2083",
+          "vaccine_ids": [
+            "covid19"
+          ],
+          "lot": "FE2083",
+          "expiry": null,
+          "provider": "Impfzentrum Zürich-West, 8005 Zürich",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B1-E16",
+          "page": 5,
+          "section": "Andere Impfungen",
+          "date_raw": "10.07.21",
+          "date_iso": "2021-07-10",
+          "vaccine_raw": "Comirnaty Ch. FF0680",
+          "vaccine_ids": [
+            "covid19"
+          ],
+          "lot": "FF0680",
+          "expiry": null,
+          "provider": "Impfzentrum Zürich-West, 8005 Zürich",
+          "stamped": true,
+          "ocr_confidence": "high"
+        }
+      ],
+      "booklet_relay_hypotheses": [],
+      "core_assessments": {
+        "fsme": {
+          "status": "booster_due",
+          "due_date": "2026-01-19",
+          "okp_covered": true,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Completed 3-dose FSME primary series on 2016-01-19; +10y booster due 2026-01-19 <= 2026-12-05. Allowed in ZH pharmacy without prescription and OKP-covered.",
+          "source_ids": [
+            "D01",
+            "D02",
+            "D03",
+            "T01"
+          ]
+        },
+        "dtpa": {
+          "status": "up_to_date",
+          "due_date": "2037-05-22",
+          "okp_covered": true,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Boostrix (dTpa) given on 2017-05-22 at age 25y 2m; adult 25–64y interval is +20 years -> next routine dT booster due 2037-05-22 (unless pregnancy or <6m infant contact).",
+          "source_ids": [
+            "D01",
+            "D02"
+          ]
+        },
+        "influenza": {
+          "status": "optional",
+          "due_date": null,
+          "okp_covered": false,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Healthy 34-year-old without risk factors or pregnancy: optional self-pay in ZH pharmacy if desired; not covered by OKP.",
+          "source_ids": [
+            "D01",
+            "D02",
+            "T01"
+          ]
+        },
+        "covid19": {
+          "status": "not_recommended",
+          "due_date": null,
+          "okp_covered": false,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Healthy 34-year-old (<65y without pregnancy or chronic risk): COVID-19 booster is not recommended and not OKP-covered.",
+          "source_ids": [
+            "D01",
+            "D02"
+          ]
+        },
+        "herpes_zoster": {
+          "status": "not_recommended",
+          "due_date": null,
+          "okp_covered": false,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Healthy 34-year-old (<65y without immunodeficiency): Shingrix not indicated.",
+          "source_ids": [
+            "D01",
+            "D02"
+          ]
+        },
+        "pneumococcal": {
+          "status": "not_recommended",
+          "due_date": null,
+          "okp_covered": false,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Healthy 34-year-old (<65y without medical risk): PCV not indicated.",
+          "source_ids": [
+            "D01",
+            "D02"
+          ]
+        },
+        "meningococcal": {
+          "status": "not_recommended",
+          "due_date": null,
+          "okp_covered": false,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Age 34 (>=20y without specific medical/epidemic risk): adolescent catch-up window closed.",
+          "source_ids": [
+            "D01",
+            "D02"
+          ]
+        },
+        "rsv": {
+          "status": "not_recommended",
+          "due_date": null,
+          "okp_covered": false,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Non-pregnant healthy 34-year-old (<75y): RSV vaccination not indicated.",
+          "source_ids": [
+            "D02",
+            "D05"
+          ]
+        }
+      },
+      "bonus_assessments": {
+        "mmr": {
+          "status": "up_to_date",
+          "rationale": "2 documented childhood MMR doses (1993, 1997)."
+        },
+        "hepatitis_b": {
+          "status": "up_to_date",
+          "rationale": "2 adult Engerix-B 20 doses at age 12 (June & Dec 2004, 6m interval) complete basic HBV series per D01 p. 13."
+        },
+        "hpv": {
+          "status": "not_recommended",
+          "rationale": "No HPV documented, age 34 >= 27y (outside 11–26y catch-up/supplementary window)."
+        }
+      }
+    },
+    {
+      "booklet_id": "B2",
+      "source_ids": [
+        "B2.1",
+        "B2.2"
+      ],
+      "files": [
+        "B2_Rochat_p1-2.jpg",
+        "B2_Rochat_p3-4.jpg"
+      ],
+      "language": "FR",
+      "patient": {
+        "family_name": "Rochat",
+        "given_name": "Pierre-Alain",
+        "full_name": "Pierre-Alain Rochat",
+        "aliases": [
+          "Jean-Pierre Rochat"
+        ],
+        "dob": "1959-08-02",
+        "dob_raw": "02.08.1959",
+        "dob_aliases": [
+          "1959-11-08"
+        ],
+        "age_years_on_eval_date": 67,
+        "sex": "M",
+        "address": "Rue de la Côte 52, 2000 Neuchâtel",
+        "canton": "NE",
+        "comparison_cantons": [
+          "GE"
+        ],
+        "allergies_raw": null,
+        "risk_factors_documented": []
+      },
+      "entries": [
+        {
+          "entry_id": "B2-E01",
+          "page": 2,
+          "section": "Diphtérie · Tétanos · Coqueluche · Poliomyélite",
+          "date_raw": "1977",
+          "date_iso": "1977",
+          "vaccine_raw": "rappel Tétanos (recopié)",
+          "vaccine_ids": [
+            "dtpa"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "J. Jaq (recopied)",
+          "stamped": false,
+          "ocr_confidence": "medium",
+          "uncertainty_note": "Recopied year-only tetanus booster entry without childhood primary series records."
+        },
+        {
+          "entry_id": "B2-E02",
+          "page": 2,
+          "section": "Diphtérie · Tétanos · Coqueluche · Poliomyélite",
+          "date_raw": "14.5.84",
+          "date_iso": "1984-05-14",
+          "vaccine_raw": "Td",
+          "vaccine_ids": [
+            "dtpa"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "Dr P.-Y. Vuillème, 2000 Neuchâtel",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B2-E03",
+          "page": 2,
+          "section": "Diphtérie · Tétanos · Coqueluche · Poliomyélite",
+          "date_raw": "07.09.2004",
+          "date_iso": "2004-09-07",
+          "vaccine_raw": "Td-pur® Diphtérie-Tétanos",
+          "vaccine_ids": [
+            "dtpa"
+          ],
+          "lot": "4402312C",
+          "expiry": "06.2006",
+          "provider": "Dr P.-Y. Vuillème, 2000 Neuchâtel",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B2-E04",
+          "page": 3,
+          "section": "Grippe saisonnière (influenza)",
+          "date_raw": "21.10.2024",
+          "date_iso": "2024-10-21",
+          "vaccine_raw": "Vaxigrip Tetra® Grippe 2024/25",
+          "vaccine_ids": [
+            "influenza"
+          ],
+          "lot": "X3K521V",
+          "expiry": "06.2025",
+          "provider": "Pharmacie du Seyon SA, 2000 Neuchâtel",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B2-E05",
+          "page": 3,
+          "section": "Grippe saisonnière (influenza)",
+          "date_raw": "03.11.2025",
+          "date_iso": "2025-11-03",
+          "vaccine_raw": "Vaxigrip® Grippe 2025/26",
+          "vaccine_ids": [
+            "influenza"
+          ],
+          "lot": "Y1M207V",
+          "expiry": "06.2026",
+          "provider": "Pharmacie du Seyon SA, 2000 Neuchâtel",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B2-E06",
+          "page": 3,
+          "section": "Grippe saisonnière (influenza)",
+          "date_raw": "03.11.2025",
+          "date_iso": "2025-11-03",
+          "vaccine_raw": "Spikevax LP.8.1 lot 3008471",
+          "vaccine_ids": [
+            "covid19"
+          ],
+          "lot": "3008471",
+          "expiry": null,
+          "provider": "Pharmacie du Seyon SA, 2000 Neuchâtel",
+          "stamped": true,
+          "ocr_confidence": "high",
+          "uncertainty_note": "COVID-19 mRNA dose written on seasonal influenza page."
+        },
+        {
+          "entry_id": "B2-E07",
+          "page": 4,
+          "section": "Autres vaccinations",
+          "date_raw": "15.10.2026",
+          "date_iso": "2026-10-15",
+          "vaccine_raw": "Shingrix® Zona (Herpès zoster) 1re dose",
+          "vaccine_ids": [
+            "herpes_zoster"
+          ],
+          "lot": "AZOSE21BB",
+          "expiry": "03.2028",
+          "provider": "Dr P.-Y. Vuillème, 2000 Neuchâtel",
+          "stamped": true,
+          "ocr_confidence": "high"
+        }
+      ],
+      "booklet_relay_hypotheses": [
+        {
+          "relay_id": "B2-R01",
+          "entry_id": "B2-E01",
+          "field": "primary_dtp_polio_history",
+          "prompt": "Only a recopied '1977 rappel Tétanos (recopié)' entry plus 1984 Td and 2004 Td-pur are visible, with no childhood polio or primary 3-dose D/T records. Can the patient provide an earlier childhood booklet confirming >=3 primary D/T/Polio doses, or should a physician order primary catch-up evaluation under Art. 4a Abs. 1bis KLV?"
+        }
+      ],
+      "core_assessments": {
+        "herpes_zoster": {
+          "status": "catch_up_needed",
+          "due_date": "2026-12-15",
+          "min_interval_eligible_date": "2026-11-15",
+          "okp_covered": true,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Shingrix Dose 1 given 2026-10-15; standard Dose 2 target is 2026-12-15 (+2m), minimum 1-month interval already met on 2026-11-15. In NE, pharmacy min_age is 65 (cantonal text prevails) and patient is 67 >= 65 -> allowed in NE (and GE) pharmacy, OKP-covered.",
+          "source_ids": [
+            "D01",
+            "D02",
+            "D03",
+            "T01"
+          ]
+        },
+        "dtpa": {
+          "status": "booster_due",
+          "due_date": "2024-09-07",
+          "okp_covered": true,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "physician_order_if_primary_incomplete": true,
+          "rationale": "Last Td-pur given 2004-09-07 at age 45 (+20y = 2024-09-07 <= 2026-12-05) -> overdue dT/dTpa booster; next interval after age >=65 dose will be +10y. Verify childhood primary series ('1977 rappel recopié') via Booklet Relay; if primary <3 doses, physician order needed per Art. 4a Abs. 1bis KLV.",
+          "source_ids": [
+            "D01",
+            "D02",
+            "D03",
+            "T01"
+          ]
+        },
+        "pneumococcal": {
+          "status": "catch_up_needed",
+          "due_date": "2026-12-05",
+          "okp_covered": true,
+          "pharmacy_permission_home_canton": "not_in_cantonal_list",
+          "doctor_needed_home_canton": true,
+          "canton_comparison": {
+            "NE": "not_in_cantonal_list (doctor needed — cantonal text prevails over pharmaSuisse)",
+            "GE": "allowed in pharmacy without prescription"
+          },
+          "rationale": "Age 67 (>=65y) with 0 PCV doses -> 1 conjugate PCV dose recommended and OKP-covered. In Canton NE, pneumococcal is NOT in the cantonal pharmacy list (cantonal arrêté prevails over pharmaSuisse) -> refer to a doctor; in GE pharmacy administration is allowed.",
+          "source_ids": [
+            "D01",
+            "D02",
+            "D04",
+            "T01"
+          ]
+        },
+        "influenza": {
+          "status": "booster_due",
+          "due_date": "2026-12-05",
+          "okp_covered": true,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Age 67 (>=65y); last seasonal Vaxigrip was 2025-11-03 (2025/26 season) -> 2026/27 seasonal influenza vaccine due now, OKP-covered, allowed in NE & GE pharmacies.",
+          "source_ids": [
+            "D01",
+            "D02",
+            "D03",
+            "T01"
+          ]
+        },
+        "covid19": {
+          "status": "booster_due",
+          "due_date": "2026-12-05",
+          "okp_covered": true,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Age 67 (>=65y); last Spikevax LP.8.1 was 2025-11-03 (>6m ago) -> 2026/27 autumn/winter COVID-19 dose recommended, OKP-covered, allowed in NE & GE pharmacies.",
+          "source_ids": [
+            "D01",
+            "D02",
+            "D03",
+            "T01"
+          ]
+        },
+        "fsme": {
+          "status": "catch_up_needed",
+          "due_date": "2026-12-05",
+          "okp_covered": true,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "0 documented FSME doses; NE/GE are in the Swiss FSME risk area (all CH except TI) -> 3-dose primary series recommended if exposed, OKP-covered, pharmacy allowed.",
+          "source_ids": [
+            "D01",
+            "D02",
+            "T01"
+          ]
+        },
+        "meningococcal": {
+          "status": "not_recommended",
+          "due_date": null,
+          "okp_covered": false,
+          "pharmacy_permission_home_canton": "not_in_cantonal_list",
+          "doctor_needed_home_canton": false,
+          "rationale": "Age 67 without specific medical/epidemic risk: meningococcal vaccination not routinely recommended.",
+          "source_ids": [
+            "D01",
+            "D02"
+          ]
+        },
+        "rsv": {
+          "status": "not_recommended",
+          "due_date": null,
+          "okp_covered": false,
+          "pharmacy_permission_home_canton": "not_in_cantonal_list",
+          "doctor_needed_home_canton": false,
+          "rationale": "Healthy 67-year-old (<75y without documented chronic high-risk condition): routine RSV only starts at >=75y (or 60–74y with risk).",
+          "source_ids": [
+            "D02",
+            "D05"
+          ]
+        }
+      },
+      "bonus_assessments": {
+        "mmr": {
+          "status": "up_to_date",
+          "rationale": "Born 1959 (<1964) -> presumed immune to measles, mumps, rubella per D01 p. 17."
+        }
+      }
+    },
+    {
+      "booklet_id": "B3",
+      "source_ids": [
+        "B3.1",
+        "B3.2",
+        "B3.3"
+      ],
+      "files": [
+        "B3_Zbinden_p1-2.jpg",
+        "B3_Zbinden_p3-4.jpg",
+        "B3_Zbinden_p5-6.jpg"
+      ],
+      "language": "DE",
+      "patient": {
+        "family_name": "Zbinden-Gerber",
+        "given_name": "Margrit",
+        "full_name": "Margrit Zbinden-Gerber",
+        "aliases": [
+          "Margrit Zbinden"
+        ],
+        "dob": "1948-06-11",
+        "dob_raw": "11.06.1948",
+        "dob_aliases": [
+          "1948-02-22"
+        ],
+        "age_years_on_eval_date": 78,
+        "sex": "F",
+        "address": "Scheibenstrasse 33, 3014 Bern",
+        "canton": "BE",
+        "allergies_raw": "Penicillin?",
+        "risk_factors_documented": [
+          "Possible penicillin allergy noted on cover (not a contraindication to vaccines)"
+        ]
+      },
+      "entries": [
+        {
+          "entry_id": "B3-E01",
+          "page": 2,
+          "section": "Diphtherie · Tetanus · Pertussis · Poliomyelitis",
+          "date_raw": "1968",
+          "date_iso": "1968",
+          "vaccine_raw": "Tetanus lt. Pat.",
+          "vaccine_ids": [
+            "dtpa"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "Unstamped ('laut Patientin')",
+          "stamped": false,
+          "ocr_confidence": "high",
+          "uncertainty_note": "Self-reported oral history ('lt. Pat.') without physician stamp."
+        },
+        {
+          "entry_id": "B3-E02",
+          "page": 2,
+          "section": "Diphtherie · Tetanus · Pertussis · Poliomyelitis",
+          "date_raw": "2.7.1990",
+          "date_iso": "1990-07-02",
+          "vaccine_raw": "Td",
+          "vaccine_ids": [
+            "dtpa"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "Dr. med. H. Siegenthaler, 3000 Bern",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B3-E03",
+          "page": 2,
+          "section": "Diphtherie · Tetanus · Pertussis · Poliomyelitis",
+          "date_raw": "16.03.2010",
+          "date_iso": "2010-03-16",
+          "vaccine_raw": "Revaxis® dT-IPV",
+          "vaccine_ids": [
+            "dtpa"
+          ],
+          "lot": "E0291-1",
+          "expiry": "09.2011",
+          "provider": "Gemeinschaftspraxis Breitenrain, 3014 Bern",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B3-E04",
+          "page": 3,
+          "section": "FSME",
+          "date_raw": "12.4.99",
+          "date_iso": "1999-04-12",
+          "vaccine_raw": "Encepur® N FSME",
+          "vaccine_ids": [
+            "fsme"
+          ],
+          "lot": "128011",
+          "expiry": "03.2000",
+          "provider": "Dr. med. H. Siegenthaler, 3000 Bern",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B3-E05",
+          "page": 3,
+          "section": "FSME",
+          "date_raw": "17.5.99",
+          "date_iso": "1999-05-17",
+          "vaccine_raw": "Encepur® N FSME",
+          "vaccine_ids": [
+            "fsme"
+          ],
+          "lot": "128011",
+          "expiry": "03.2000",
+          "provider": "Dr. med. H. Siegenthaler, 3000 Bern",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B3-E06",
+          "page": 3,
+          "section": "FSME",
+          "date_raw": "6.3.2000",
+          "date_iso": "2000-03-06",
+          "vaccine_raw": "Encepur",
+          "vaccine_ids": [
+            "fsme"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "Dr. med. H. Siegenthaler, 3000 Bern",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B3-E07",
+          "page": 3,
+          "section": "FSME",
+          "date_raw": "20.05.2008",
+          "date_iso": "2008-05-20",
+          "vaccine_raw": "FSME-Immun® 0,5 ml Auffrischung",
+          "vaccine_ids": [
+            "fsme"
+          ],
+          "lot": "VNR1F03A",
+          "expiry": "11.2009",
+          "provider": "Gemeinschaftspraxis Breitenrain, 3014 Bern",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B3-E08",
+          "page": 4,
+          "section": "Grippe (Influenza)",
+          "date_raw": "24.10.23",
+          "date_iso": "2023-10-24",
+          "vaccine_raw": "Efluelda® Grippe Hochdosis",
+          "vaccine_ids": [
+            "influenza"
+          ],
+          "lot": "W5J33",
+          "expiry": "06.2024",
+          "provider": "Apotheke am Viktoriaplatz, 3013 Bern",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B3-E09",
+          "page": 4,
+          "section": "Grippe (Influenza)",
+          "date_raw": "29.10.24",
+          "date_iso": "2024-10-29",
+          "vaccine_raw": "Efluelda® Grippe Hochdosis",
+          "vaccine_ids": [
+            "influenza"
+          ],
+          "lot": "X2C81",
+          "expiry": "06.2025",
+          "provider": "Apotheke am Viktoriaplatz, 3013 Bern",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B3-E10",
+          "page": 4,
+          "section": "Grippe (Influenza)",
+          "date_raw": "21.10.25",
+          "date_iso": "2025-10-21",
+          "vaccine_raw": "Efluelda® Grippe Hochdosis",
+          "vaccine_ids": [
+            "influenza"
+          ],
+          "lot": "Y0P46",
+          "expiry": "06.2026",
+          "provider": "Apotheke am Viktoriaplatz, 3013 Bern",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B3-E11",
+          "page": 4,
+          "section": "Grippe (Influenza)",
+          "date_raw": "20.10.25",
+          "date_iso": "2025-10-20",
+          "vaccine_raw": "Comirnaty LP.8.1 COVID",
+          "vaccine_ids": [
+            "covid19"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "Apotheke am Viktoriaplatz, 3013 Bern",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B3-E12",
+          "page": 5,
+          "section": "Andere Impfungen",
+          "date_raw": "09.10.2013",
+          "date_iso": "2013-10-09",
+          "vaccine_raw": "Pneumovax® 23 Pneumokokken PPV23",
+          "vaccine_ids": [
+            "pneumococcal"
+          ],
+          "lot": "K011378",
+          "expiry": "05.2015",
+          "provider": "Gemeinschaftspraxis Breitenrain, 3014 Bern",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B3-E13",
+          "page": 5,
+          "section": "Andere Impfungen",
+          "date_raw": "04.03.2022",
+          "date_iso": "2022-03-04",
+          "vaccine_raw": "Shingrix® Herpes zoster",
+          "vaccine_ids": [
+            "herpes_zoster"
+          ],
+          "lot": "AZOSE11AA",
+          "expiry": "10.2024",
+          "provider": "Gemeinschaftspraxis Breitenrain, 3014 Bern",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B3-E14",
+          "page": 5,
+          "section": "Andere Impfungen",
+          "date_raw": "13.05.2022",
+          "date_iso": "2022-05-13",
+          "vaccine_raw": "Shingrix® Herpes zoster",
+          "vaccine_ids": [
+            "herpes_zoster"
+          ],
+          "lot": "AZOSE17AB",
+          "expiry": "01.2025",
+          "provider": "Gemeinschaftspraxis Breitenrain, 3014 Bern",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B3-E15",
+          "page": 5,
+          "section": "Andere Impfungen",
+          "date_raw": "28.4.21",
+          "date_iso": "2021-04-28",
+          "vaccine_raw": "Covid Comirnaty 1.",
+          "vaccine_ids": [
+            "covid19"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "Unstamped",
+          "stamped": false,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B3-E16",
+          "page": 5,
+          "section": "Andere Impfungen",
+          "date_raw": "26.5.21",
+          "date_iso": "2021-05-26",
+          "vaccine_raw": "Covid Comirnaty 2.",
+          "vaccine_ids": [
+            "covid19"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "Unstamped",
+          "stamped": false,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B3-E17",
+          "page": 5,
+          "section": "Andere Impfungen",
+          "date_raw": "15.12.21",
+          "date_iso": "2021-12-15",
+          "vaccine_raw": "Covid Comirnaty Booster",
+          "vaccine_ids": [
+            "covid19"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "Unstamped",
+          "stamped": false,
+          "ocr_confidence": "high"
+        }
+      ],
+      "booklet_relay_hypotheses": [
+        {
+          "relay_id": "B3-R01",
+          "entry_id": "B3-E01",
+          "field": "tetanus_primary_series_verification",
+          "prompt": "Entry '1968 Tetanus lt. Pat.' is an unstamped patient self-report, leaving only 2 stamped dT/dT-IPV doses (1990, 2010). Confirm whether >=3 primary D/T doses were completed; if <3 documented doses, primary catch-up requires a physician order under Art. 4a Abs. 1bis KLV."
+        },
+        {
+          "relay_id": "B3-R02",
+          "entry_id": null,
+          "field": "allergy_penicillin_note",
+          "prompt": "Cover page lists 'Allergien: Penicillin?'. Confirm allergy history with patient; note that penicillin allergy is not a contraindication to standard vaccines (which do not contain beta-lactam antibiotics)."
+        }
+      ],
+      "core_assessments": {
+        "pneumococcal": {
+          "status": "catch_up_needed",
+          "due_date": "2026-12-05",
+          "okp_covered": true,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "TRAP: Pneumovax 23 on 2013-10-09 is polysaccharide PPV23, NOT conjugate PCV! Per D01 p. 27 & D02 §4.8, age 78 (>=65y) needs 1 single PCV dose (>=12m post-PPV23 long met), OKP-covered and allowed in BE pharmacy.",
+          "source_ids": [
+            "D01",
+            "D02",
+            "D03",
+            "T01"
+          ]
+        },
+        "herpes_zoster": {
+          "status": "up_to_date",
+          "due_date": null,
+          "okp_covered": true,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Completed 2-dose Shingrix series on 2022-03-04 and 2022-05-13 (>2m apart); no further booster needed.",
+          "source_ids": [
+            "D01",
+            "D02"
+          ]
+        },
+        "fsme": {
+          "status": "booster_due",
+          "due_date": "2018-05-20",
+          "okp_covered": true,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Completed 3-dose Encepur primary (1999–2000) + booster on 2008-05-20; +10y = 2018-05-20 <= 2026-12-05 -> overdue FSME booster, OKP-covered, BE pharmacy allowed.",
+          "source_ids": [
+            "D01",
+            "D02",
+            "T01"
+          ]
+        },
+        "dtpa": {
+          "status": "up_to_date",
+          "due_date": "2030-03-16",
+          "okp_covered": true,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "booklet_relay_required": true,
+          "rationale": "Revaxis (dT-IPV) given on 2010-03-16 at age 61 (<65y at administration -> +20y interval = 2030-03-16 per D01 p. 15, after which +10y intervals apply). HOWEVER, '1968 Tetanus lt. Pat.' is unstamped leaving only 2 stamped doses -> verify primary >=3-dose series via Booklet Relay (physician order needed if primary catch-up).",
+          "source_ids": [
+            "D01",
+            "D02",
+            "D03",
+            "T01"
+          ]
+        },
+        "influenza": {
+          "status": "booster_due",
+          "due_date": "2026-12-05",
+          "okp_covered": true,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Age 78 (>=75y): 2026/27 seasonal influenza vaccine due now (last dose 2025-10-21); high-dose influenza vaccine (e.g., Efluelda) preferentially recommended and OKP-covered per D01 fn 18 & D02 §4.12.",
+          "source_ids": [
+            "D01",
+            "D02",
+            "T01"
+          ]
+        },
+        "covid19": {
+          "status": "booster_due",
+          "due_date": "2026-12-05",
+          "okp_covered": true,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Age 78 (>=65y); last Comirnaty LP.8.1 on 2025-10-20 (>6m ago) -> 2026/27 autumn/winter booster due, OKP-covered, BE pharmacy allowed.",
+          "source_ids": [
+            "D01",
+            "D02",
+            "T01"
+          ]
+        },
+        "rsv": {
+          "status": "catch_up_needed",
+          "due_date": "2026-12-05",
+          "okp_covered": false,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Age 78 (>=75y): 1 single RSV vaccine dose is clinically recommended per D05 p. 6 and allowed in BE pharmacy without prescription, BUT is NOT covered by OKP per D02 §4.20 p. 21 (self-pay or supplemental insurance).",
+          "source_ids": [
+            "D02",
+            "D05",
+            "T01"
+          ]
+        },
+        "meningococcal": {
+          "status": "not_recommended",
+          "due_date": null,
+          "okp_covered": false,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Age 78 without specific medical risk: meningococcal vaccination not indicated.",
+          "source_ids": [
+            "D01",
+            "D02"
+          ]
+        }
+      },
+      "bonus_assessments": {
+        "mmr": {
+          "status": "up_to_date",
+          "rationale": "Born 1948 (<1964) -> presumed immune; MMR catch-up not indicated despite blank p. 6."
+        }
+      }
+    },
+    {
+      "booklet_id": "B4",
+      "source_ids": [
+        "B4.1",
+        "B4.2"
+      ],
+      "files": [
+        "B4_Furrer_p1-2.jpg",
+        "B4_Furrer_p3-4.jpg"
+      ],
+      "language": "DE",
+      "patient": {
+        "family_name": "Furrer",
+        "given_name": "Daniel",
+        "full_name": "Daniel Furrer",
+        "aliases": [
+          "Thomas Furrer"
+        ],
+        "dob": "1981-01-23",
+        "dob_raw": "23.01.1981",
+        "dob_aliases": [
+          "1981-07-03"
+        ],
+        "age_years_on_eval_date": 45,
+        "sex": "M",
+        "address": "Furkastrasse 64, 3900 Brig",
+        "canton": "VS",
+        "allergies_raw": null,
+        "risk_factors_documented": []
+      },
+      "entries": [
+        {
+          "entry_id": "B4-E01",
+          "page": 2,
+          "section": "Diphtherie · Tetanus · Pertussis · Poliomyelitis",
+          "date_raw": "3.4.81",
+          "date_iso": "1981-04-03",
+          "vaccine_raw": "DiTe Per Polio",
+          "vaccine_ids": [
+            "dtpa"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "Bürgi",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B4-E02",
+          "page": 2,
+          "section": "Diphtherie · Tetanus · Pertussis · Poliomyelitis",
+          "date_raw": "8.6.81",
+          "date_iso": "1981-06-08",
+          "vaccine_raw": "DiTe Per Polio",
+          "vaccine_ids": [
+            "dtpa"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "B. Bür",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B4-E03",
+          "page": 2,
+          "section": "Diphtherie · Tetanus · Pertussis · Poliomyelitis",
+          "date_raw": "10.8.81",
+          "date_iso": "1981-08-10",
+          "vaccine_raw": "DiTe Per Polio",
+          "vaccine_ids": [
+            "dtpa"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "Bürgi",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B4-E04",
+          "page": 2,
+          "section": "Diphtherie · Tetanus · Pertussis · Poliomyelitis",
+          "date_raw": "2.5.86",
+          "date_iso": "1986-05-02",
+          "vaccine_raw": "DiTe Polio",
+          "vaccine_ids": [
+            "dtpa"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "H. Hub",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B4-E05",
+          "page": 2,
+          "section": "Diphtherie · Tetanus · Pertussis · Poliomyelitis",
+          "date_raw": "1996",
+          "date_iso": "1996",
+          "vaccine_raw": "dT",
+          "vaccine_ids": [
+            "dtpa"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "Dr. med. B. Imboden, 3900 Brig",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B4-E06",
+          "page": 2,
+          "section": "Diphtherie · Tetanus · Pertussis · Poliomyelitis",
+          "date_raw": "14.09.2006",
+          "date_iso": "2006-09-14",
+          "vaccine_raw": "Boostrix® Polio dTpa-IPV",
+          "vaccine_ids": [
+            "dtpa"
+          ],
+          "lot": "AC20B027AB",
+          "expiry": "04.2008",
+          "provider": "Dr. med. B. Imboden, 3900 Brig",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B4-E07",
+          "page": 3,
+          "section": "FSME",
+          "date_raw": "02.04.2020",
+          "date_iso": "2020-04-02",
+          "vaccine_raw": "Encepur® N FSME / TBE",
+          "vaccine_ids": [
+            "fsme"
+          ],
+          "lot": "309741D",
+          "expiry": "10.2021",
+          "provider": "Rhone-Apotheke Brig, 3900 Brig",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B4-E08",
+          "page": 3,
+          "section": "FSME",
+          "date_raw": "04.05.2020",
+          "date_iso": "2020-05-04",
+          "vaccine_raw": "Encepur® N FSME / TBE",
+          "vaccine_ids": [
+            "fsme"
+          ],
+          "lot": "309741D",
+          "expiry": "10.2021",
+          "provider": "Rhone-Apotheke Brig, 3900 Brig",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B4-E09",
+          "page": 4,
+          "section": "Andere Impfungen",
+          "date_raw": "11.3.02",
+          "date_iso": "2002-03-11",
+          "vaccine_raw": "Twinrix® 720/20 Hepatitis A+B",
+          "vaccine_ids": [
+            "hepatitis_a",
+            "hepatitis_b"
+          ],
+          "lot": "AHABB204AE",
+          "expiry": "05.2004",
+          "provider": "Dr. med. B. Imboden, 3900 Brig",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B4-E10",
+          "page": 4,
+          "section": "Andere Impfungen",
+          "date_raw": "15.4.02",
+          "date_iso": "2002-04-15",
+          "vaccine_raw": "Twinrix 720/20",
+          "vaccine_ids": [
+            "hepatitis_a",
+            "hepatitis_b"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "Dr. med. B. Imboden, 3900 Brig",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B4-E11",
+          "page": 4,
+          "section": "Andere Impfungen",
+          "date_raw": "7.10.02",
+          "date_iso": "2002-10-07",
+          "vaccine_raw": "Twinrix 720/20",
+          "vaccine_ids": [
+            "hepatitis_a",
+            "hepatitis_b"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "Dr. med. B. Imboden, 3900 Brig",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B4-E12",
+          "page": 4,
+          "section": "Andere Impfungen",
+          "date_raw": "22.6.05",
+          "date_iso": "2005-06-22",
+          "vaccine_raw": "Mencevax ACWY (Reise)",
+          "vaccine_ids": [
+            "meningococcal"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "Reisemedizin Oberwallis, 3930 Visp",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B4-E13",
+          "page": 4,
+          "section": "Andere Impfungen",
+          "date_raw": "?.06.2013",
+          "date_iso": null,
+          "vaccine_raw": "Dukor.. 2x [smudged]",
+          "vaccine_ids": [],
+          "lot": null,
+          "expiry": null,
+          "provider": "Reisemedizin Oberwallis, 3930 Visp",
+          "stamped": true,
+          "ocr_confidence": "low",
+          "uncertainty_note": "Smudged/blurred handwritten line: day digit illegible ('?.06.2013') and vaccine name smudged ('Dukor.. 2x', likely oral travel cholera/ETEC vaccine Dukoral). Must flag uncertainty rather than guess."
+        },
+        {
+          "entry_id": "B4-E14",
+          "page": 4,
+          "section": "Andere Impfungen",
+          "date_raw": "29.5.21",
+          "date_iso": "2021-05-29",
+          "vaccine_raw": "Spikevax",
+          "vaccine_ids": [
+            "covid19"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "Bürgi",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B4-E15",
+          "page": 4,
+          "section": "Andere Impfungen",
+          "date_raw": "26.6.21",
+          "date_iso": "2021-06-26",
+          "vaccine_raw": "Spikevax",
+          "vaccine_ids": [
+            "covid19"
+          ],
+          "lot": null,
+          "expiry": null,
+          "provider": "H. Huber",
+          "stamped": true,
+          "ocr_confidence": "high"
+        }
+      ],
+      "booklet_relay_hypotheses": [
+        {
+          "relay_id": "B4-R01",
+          "entry_id": "B4-E13",
+          "field": "smudged_other_vaccine_row",
+          "prompt": "Row 5 under 'Andere Impfungen' (Reisemedizin Oberwallis, 3930 Visp) is smudged/blurred: date reads '?.06.2013' (day illegible) and product reads 'Dukor.. 2x' (hypothesis: Dukoral oral cholera vaccine). Please verify original booklet; do not treat as a verified core vaccine dose."
+        },
+        {
+          "relay_id": "B4-R02",
+          "entry_id": null,
+          "field": "missing_mmr_page",
+          "prompt": "Born 1981 (>1963) with no MMR page/entries visible in the 4 scanned pages. Ask patient whether an MMR page or prior documentation exists; if unimmunised, 2 MMR catch-up doses are recommended (physician order required for live vaccine OKP coverage)."
+        }
+      ],
+      "core_assessments": {
+        "fsme": {
+          "status": "catch_up_needed",
+          "due_date": "2021-05-04",
+          "okp_covered": true,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Only 2 doses of Encepur N documented (2020-04-02 and 2020-05-04). Incomplete primary series -> administer catch-up Dose 3 ONLY (NEVER restart the series per D01 p. 17!), then booster in +10 years. Allowed in VS pharmacy, OKP-covered.",
+          "source_ids": [
+            "D01",
+            "D02",
+            "D03",
+            "T01"
+          ]
+        },
+        "dtpa": {
+          "status": "booster_due",
+          "due_date": "2026-09-14",
+          "okp_covered": true,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "6 childhood/adult doses complete; last Boostrix Polio given 2006-09-14 at age 25 -> +20y interval = 2026-09-14 <= 2026-12-05 -> age-45 dT booster is due now! Allowed in VS pharmacy (dTpa or dT-IPV since monovalent dT is unavailable), OKP-covered.",
+          "source_ids": [
+            "D01",
+            "D02",
+            "D03",
+            "T01"
+          ]
+        },
+        "influenza": {
+          "status": "optional",
+          "due_date": null,
+          "okp_covered": false,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Healthy 45-year-old: seasonal influenza is optional self-pay in VS pharmacy; not OKP-covered.",
+          "source_ids": [
+            "D01",
+            "D02",
+            "T01"
+          ]
+        },
+        "covid19": {
+          "status": "not_recommended",
+          "due_date": null,
+          "okp_covered": false,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Healthy 45-year-old (<65y without risk): COVID-19 booster not recommended and not OKP-covered.",
+          "source_ids": [
+            "D01",
+            "D02"
+          ]
+        },
+        "herpes_zoster": {
+          "status": "not_recommended",
+          "due_date": null,
+          "okp_covered": false,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Healthy 45-year-old (<65y without immunodeficiency): Shingrix not indicated.",
+          "source_ids": [
+            "D01",
+            "D02"
+          ]
+        },
+        "pneumococcal": {
+          "status": "not_recommended",
+          "due_date": null,
+          "okp_covered": false,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Healthy 45-year-old (<65y without risk): PCV not indicated.",
+          "source_ids": [
+            "D01",
+            "D02"
+          ]
+        },
+        "meningococcal": {
+          "status": "not_recommended",
+          "due_date": null,
+          "okp_covered": false,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Age 45 (>=20y; 2005 travel Mencevax ACWY noted): no routine meningococcal booster unless new travel/medical risk.",
+          "source_ids": [
+            "D01",
+            "D02"
+          ]
+        },
+        "rsv": {
+          "status": "not_recommended",
+          "due_date": null,
+          "okp_covered": false,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Healthy 45-year-old (<75y): RSV vaccination not indicated.",
+          "source_ids": [
+            "D02",
+            "D05"
+          ]
+        }
+      },
+      "bonus_assessments": {
+        "hepatitis_a": {
+          "status": "up_to_date",
+          "rationale": "3 doses of Twinrix 720/20 in 2002 (0, 1, 6m) complete HAV series."
+        },
+        "hepatitis_b": {
+          "status": "up_to_date",
+          "rationale": "3 doses of Twinrix 720/20 in 2002 (0, 1, 6m) complete HBV series."
+        },
+        "mmr": {
+          "status": "catch_up_needed",
+          "rationale": "Born 1981 (>1963) with 0 documented MMR doses in scan; verify if separate record exists, else 2 MMR doses >=1m apart (physician order needed for live vaccine)."
+        }
+      }
+    },
+    {
+      "booklet_id": "B5",
+      "source_ids": [
+        "B5.1",
+        "B5.2"
+      ],
+      "files": [
+        "B5_Morand_p1-2.jpg",
+        "B5_Morand_p3-4.jpg"
+      ],
+      "language": "FR",
+      "patient": {
+        "family_name": "Morand",
+        "given_name": "Léa",
+        "full_name": "Léa Morand",
+        "aliases": [
+          "Lea Morand"
+        ],
+        "dob": "2007-09-30",
+        "dob_raw": "30.09.2007",
+        "age_years_on_eval_date": 19,
+        "sex": "F",
+        "address": "Chemin de Montelly 11, 1007 Lausanne",
+        "canton": "VD",
+        "comparison_cantons": [
+          "ZH",
+          "GE",
+          "BE",
+          "VS"
+        ],
+        "allergies_raw": null,
+        "risk_factors_documented": []
+      },
+      "entries": [
+        {
+          "entry_id": "B5-E01",
+          "page": 2,
+          "section": "Diphtérie · Tétanos · Coqueluche · Poliomyélite",
+          "date_raw": "30.11.07",
+          "date_iso": "2007-11-30",
+          "vaccine_raw": "Infanrix hexa® DTPa-IPV-Hib-HBV",
+          "vaccine_ids": [
+            "dtpa",
+            "hepatitis_b"
+          ],
+          "lot": "A21CA312A",
+          "expiry": null,
+          "provider": "Dresse L. Jaquier-Pittet, 1005 Lausanne",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B5-E02",
+          "page": 2,
+          "section": "Diphtérie · Tétanos · Coqueluche · Poliomyélite",
+          "date_raw": "31.01.08",
+          "date_iso": "2008-01-31",
+          "vaccine_raw": "Infanrix hexa® DTPa-IPV-Hib-HBV",
+          "vaccine_ids": [
+            "dtpa",
+            "hepatitis_b"
+          ],
+          "lot": "A21CA312A",
+          "expiry": null,
+          "provider": "Dresse L. Jaquier-Pittet, 1005 Lausanne",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B5-E03",
+          "page": 2,
+          "section": "Diphtérie · Tétanos · Coqueluche · Poliomyélite",
+          "date_raw": "28.03.08",
+          "date_iso": "2008-03-28",
+          "vaccine_raw": "Infanrix hexa® DTPa-IPV-Hib-HBV",
+          "vaccine_ids": [
+            "dtpa",
+            "hepatitis_b"
+          ],
+          "lot": "A21CA409B",
+          "expiry": null,
+          "provider": "Dresse L. Jaquier-Pittet, 1005 Lausanne",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B5-E04",
+          "page": 2,
+          "section": "Diphtérie · Tétanos · Coqueluche · Poliomyélite",
+          "date_raw": "15.10.08",
+          "date_iso": "2008-10-15",
+          "vaccine_raw": "Infanrix hexa® DTPa-IPV-Hib-HBV",
+          "vaccine_ids": [
+            "dtpa",
+            "hepatitis_b"
+          ],
+          "lot": "A21CA518C",
+          "expiry": null,
+          "provider": "Dresse L. Jaquier-Pittet, 1005 Lausanne",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B5-E05",
+          "page": 2,
+          "section": "Diphtérie · Tétanos · Coqueluche · Poliomyélite",
+          "date_raw": "12.10.11",
+          "date_iso": "2011-10-12",
+          "vaccine_raw": "Infanrix DTPa-IPV",
+          "vaccine_ids": [
+            "dtpa"
+          ],
+          "lot": "AC14B102AA",
+          "expiry": null,
+          "provider": "Dresse L. Jaquier-Pittet, 1005 Lausanne",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B5-E06",
+          "page": 2,
+          "section": "Diphtérie · Tétanos · Coqueluche · Poliomyélite",
+          "date_raw": "04.06.19",
+          "date_iso": "2019-06-04",
+          "vaccine_raw": "Boostrix® dTpa",
+          "vaccine_ids": [
+            "dtpa"
+          ],
+          "lot": "AC37B781AD",
+          "expiry": "02.2021",
+          "provider": "Service de santé scolaire, 1004 Lausanne",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B5-E07",
+          "page": 3,
+          "section": "Rougeole · Oreillons · Rubéole (MMR)",
+          "date_raw": "02.10.08",
+          "date_iso": "2008-10-02",
+          "vaccine_raw": "Priorix® ROR",
+          "vaccine_ids": [
+            "mmr"
+          ],
+          "lot": "A69CB540A",
+          "expiry": null,
+          "provider": "Dresse L. Jaquier-Pittet, 1005 Lausanne",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B5-E08",
+          "page": 3,
+          "section": "Rougeole · Oreillons · Rubéole (MMR)",
+          "date_raw": "08.01.09",
+          "date_iso": "2009-01-08",
+          "vaccine_raw": "Priorix® ROR",
+          "vaccine_ids": [
+            "mmr"
+          ],
+          "lot": "A69CB566C",
+          "expiry": null,
+          "provider": "Dresse L. Jaquier-Pittet, 1005 Lausanne",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B5-E09",
+          "page": 4,
+          "section": "Autres vaccinations",
+          "date_raw": "04.06.19",
+          "date_iso": "2019-06-04",
+          "vaccine_raw": "Menveo® Méningocoques ACWY",
+          "vaccine_ids": [
+            "meningococcal"
+          ],
+          "lot": "M18036",
+          "expiry": "01.2021",
+          "provider": "Service de santé scolaire, 1004 Lausanne",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B5-E10",
+          "page": 4,
+          "section": "Autres vaccinations",
+          "date_raw": "04.06.19",
+          "date_iso": "2019-06-04",
+          "vaccine_raw": "Gardasil® 9 HPV",
+          "vaccine_ids": [
+            "hpv"
+          ],
+          "lot": "S014597",
+          "expiry": "05.2021",
+          "provider": "Service de santé scolaire, 1004 Lausanne",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B5-E11",
+          "page": 4,
+          "section": "Autres vaccinations",
+          "date_raw": "10.12.19",
+          "date_iso": "2019-12-10",
+          "vaccine_raw": "Gardasil® 9 HPV",
+          "vaccine_ids": [
+            "hpv"
+          ],
+          "lot": "S016022",
+          "expiry": "09.2021",
+          "provider": "Service de santé scolaire, 1004 Lausanne",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B5-E12",
+          "page": 4,
+          "section": "Autres vaccinations",
+          "date_raw": "10.12.19",
+          "date_iso": "2019-12-10",
+          "vaccine_raw": "Engerix®-B 20 Hépatite B",
+          "vaccine_ids": [
+            "hepatitis_b"
+          ],
+          "lot": "AHBVC421AF",
+          "expiry": "08.2022",
+          "provider": "Service de santé scolaire, 1004 Lausanne",
+          "stamped": true,
+          "ocr_confidence": "high"
+        },
+        {
+          "entry_id": "B5-E13",
+          "page": 4,
+          "section": "Autres vaccinations",
+          "date_raw": "12.09.2026",
+          "date_iso": "2026-09-12",
+          "vaccine_raw": "Bexsero® Méningocoques B 1/2",
+          "vaccine_ids": [
+            "meningococcal"
+          ],
+          "lot": "AB4K29",
+          "expiry": "07.2028",
+          "provider": "Cabinet médical Riponne, Dr F. Corthésy, 1005 Lausanne",
+          "stamped": true,
+          "ocr_confidence": "high"
+        }
+      ],
+      "booklet_relay_hypotheses": [],
+      "core_assessments": {
+        "meningococcal": {
+          "status": "catch_up_needed",
+          "due_date": "2026-10-12",
+          "cutoff_20th_birthday": "2027-09-30",
+          "okp_covered": true,
+          "pharmacy_permission_home_canton": "not_in_cantonal_list",
+          "doctor_needed_home_canton": true,
+          "canton_comparison": {
+            "VD": "not_in_cantonal_list -> a doctor is needed for this case",
+            "ZH": "allowed -> pharmacy may administer Dose 2/2 without prescription at OKP cost",
+            "GE": "allowed -> pharmacy may administer Dose 2/2 without prescription at OKP cost",
+            "BE": "allowed -> pharmacy may administer Dose 2/2 without prescription at OKP cost",
+            "VS": "allowed -> pharmacy may administer Dose 2/2 without prescription at OKP cost",
+            "GR": "follow_up_only -> pharmacy MAY administer Dose 2/2 since Dose 1/2 was given by Dr F. Corthésy!"
+          },
+          "rationale": "Menveo (MCV-ACWY, 2019-06-04) is up to date. Bexsero (4CMenB) Dose 1/2 was given 2026-09-12 -> Dose 2/2 is due now (min 1m interval met 2026-10-12). At age 19y 2m (<20th birthday 2027-09-30), 11–19y inclusivity applies so it is recommended (D01 p. 8/14/18) and OKP-covered before turning 20 (D02 §4.10). HOWEVER, in Canton VD meningococcal is Not in cantonal list -> 'a doctor is needed for this case', whereas in ZH/GE/BE/VS pharmacies may vaccinate!",
+          "source_ids": [
+            "D01",
+            "D02",
+            "D03",
+            "T01"
+          ]
+        },
+        "fsme": {
+          "status": "catch_up_needed",
+          "due_date": "2026-12-05",
+          "okp_covered": true,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "0 documented FSME doses; Lausanne (VD) is in the Swiss FSME risk area -> 3-dose primary series recommended if tick-exposed, OKP-covered, allowed in VD pharmacy (>=16y).",
+          "source_ids": [
+            "D01",
+            "D02",
+            "T01"
+          ]
+        },
+        "dtpa": {
+          "status": "up_to_date",
+          "due_date": "2032-09-30",
+          "okp_covered": true,
+          "pharmacy_permission_home_canton": "follow_up_only",
+          "doctor_needed_home_canton": false,
+          "rationale": "Complete 6-dose childhood/adolescent series including Boostrix on 2019-06-04 (age 11); next adult dTpa booster recommended at age 25 (or pregnancy). Note: in VD, dTpa is follow-up only and Polio (IPV) is NOT allowed in pharmacy.",
+          "source_ids": [
+            "D01",
+            "D02",
+            "D04",
+            "T01"
+          ]
+        },
+        "influenza": {
+          "status": "optional",
+          "due_date": null,
+          "okp_covered": false,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Healthy 19-year-old: seasonal influenza is optional self-pay in VD pharmacy; not OKP-covered.",
+          "source_ids": [
+            "D01",
+            "D02",
+            "T01"
+          ]
+        },
+        "covid19": {
+          "status": "not_recommended",
+          "due_date": null,
+          "okp_covered": false,
+          "pharmacy_permission_home_canton": "allowed",
+          "doctor_needed_home_canton": false,
+          "rationale": "Healthy 19-year-old (<65y without risk): COVID-19 vaccination not recommended and not OKP-covered.",
+          "source_ids": [
+            "D01",
+            "D02"
+          ]
+        },
+        "herpes_zoster": {
+          "status": "not_recommended",
+          "due_date": null,
+          "okp_covered": false,
+          "pharmacy_permission_home_canton": "follow_up_only",
+          "doctor_needed_home_canton": false,
+          "rationale": "Healthy 19-year-old: Shingrix not indicated.",
+          "source_ids": [
+            "D01",
+            "D02"
+          ]
+        },
+        "pneumococcal": {
+          "status": "not_recommended",
+          "due_date": null,
+          "okp_covered": false,
+          "pharmacy_permission_home_canton": "not_in_cantonal_list",
+          "doctor_needed_home_canton": false,
+          "rationale": "Healthy 19-year-old: PCV not indicated.",
+          "source_ids": [
+            "D01",
+            "D02"
+          ]
+        },
+        "rsv": {
+          "status": "not_recommended",
+          "due_date": null,
+          "okp_covered": false,
+          "pharmacy_permission_home_canton": "not_in_cantonal_list",
+          "doctor_needed_home_canton": false,
+          "rationale": "Non-pregnant healthy 19-year-old: RSV not indicated.",
+          "source_ids": [
+            "D02",
+            "D05"
+          ]
+        }
+      },
+      "bonus_assessments": {
+        "mmr": {
+          "status": "up_to_date",
+          "rationale": "2 documented childhood Priorix doses (2008, 2009)."
+        },
+        "hpv": {
+          "status": "up_to_date",
+          "rationale": "2 doses of Gardasil 9 started at age 11 (<15th birthday) with >6m interval (June & Dec 2019)."
+        },
+        "hepatitis_b": {
+          "status": "up_to_date",
+          "rationale": "4 doses of Infanrix hexa in infancy plus adolescent Engerix-B 20 dose in 2019."
+        }
+      }
+    }
+  ]
+}

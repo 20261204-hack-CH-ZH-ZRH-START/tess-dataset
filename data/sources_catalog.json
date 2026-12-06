@@ -1,0 +1,814 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "tess_sources_catalog",
+  "clocks": {
+    "frozen_date": "2026-12-02",
+    "eval_date": "2026-12-05",
+    "klv_effective_date": "2027-01-01"
+  },
+  "supported_languages": [
+    "EN",
+    "ES",
+    "DE",
+    "FR",
+    "IT"
+  ],
+  "counts": {
+    "sources": 22,
+    "official_documents": 5,
+    "tables": 1,
+    "booklet_scans": 12,
+    "external_links": 4,
+    "curated_passages": 16
+  },
+  "pack_notes": [
+    "START Hack League Zurich 2026",
+    "One row per file in the data pack, plus useful links that are not stored as files.",
+    "Official documents (D01–D05) are unchanged copies of the publisher's files; the URL is the original source.",
+    "If a document and the cantonal table disagree, the official document prevails.",
+    "Vaccination booklets (B1–B5) are fictional and generated for the hackathon. Every page is marked FICTIONAL.",
+    "Retrieved on = date the file or link was checked."
+  ],
+  "sources": [
+    {
+      "id": "D01",
+      "category": "official_federal_document",
+      "authority_tier": 1,
+      "folder": "01_Official_documents",
+      "file_name": "BAG_Schweizerischer_Impfplan_2026_DE.pdf",
+      "title": "Schweizerischer Impfplan 2026",
+      "publisher": "BAG / EKIF",
+      "doc_type": "Official recommendation (PDF, 50 p.)",
+      "language": "DE",
+      "version": "Stand Februar 2026",
+      "purpose": "Reference for every recommendation: who should get which vaccine, when, how many doses, boosters, catch-up rules.",
+      "source_url": "https://www.bag.admin.ch/dam/de/sd-web/Oj0BSN-w-Ggs/Schweizerischer%20Impfplan_2026_DE_Web_final%20(3).pdf",
+      "retrieved_on": "02.12.2026"
+    },
+    {
+      "id": "D02",
+      "category": "official_federal_document",
+      "authority_tier": 1,
+      "folder": "01_Official_documents",
+      "file_name": "BAG_KLV_Art12a_Referenzdokument_Impfungen_2027-01-01.pdf",
+      "title": "Referenzdokument Prophylaktische Impfungen (KLV Art. 12a)",
+      "publisher": "BAG",
+      "doc_type": "Legal reference document (PDF, 21 p.)",
+      "language": "DE",
+      "version": "Version of 01.01.2027 (replaces version of 01.07.2026)",
+      "purpose": "Which vaccinations are covered by basic insurance (OKP) from 1 January 2027, including vaccinations in pharmacies, and when a medical order is needed.",
+      "source_url": "https://www.bag.admin.ch/dam/de/sd-web/i47oc0NkmKhD/KLV_Art.%2012a_Referenzdokument%20Prophylaktische%20Impfungen%20vom%201.%20Januar%202027.pdf",
+      "retrieved_on": "02.12.2026"
+    },
+    {
+      "id": "D03",
+      "category": "official_federal_document",
+      "authority_tier": 1,
+      "folder": "01_Official_documents",
+      "file_name": "BAG_Kommentar_KLV_Aenderungen_2026-07-01_2027-01-01.pdf",
+      "title": "Kommentar zu den Änderungen der KLV vom 9. Juni 2026 per 1. Juli 2026 und 1. Januar 2027 (AS 2026 336)",
+      "publisher": "BAG",
+      "doc_type": "Explanatory commentary (PDF, 7 p.)",
+      "language": "DE",
+      "version": "Amendment of 09.06.2026, published 24.06.2026",
+      "purpose": "Explains the reform: pharmacists vaccinating people 16+ at OKP cost, co-payment, exceptions that still need a medical order.",
+      "source_url": "https://www.bag.admin.ch/dam/it/sd-web/hB7uwEMylr2J/Kommentar%20zu%20den%20%C3%84nderungen%20der%20KLV%20per%201.7.2026%20und%201.1.2027.pdf",
+      "retrieved_on": "02.12.2026"
+    },
+    {
+      "id": "D04",
+      "category": "industry_overview",
+      "authority_tier": 3,
+      "folder": "01_Official_documents",
+      "file_name": "pharmaSuisse_Erlaubte_Impfungen_Apotheke_Kantone_2026-11-11.pdf",
+      "title": "Erlaubte Impfungen in der Apotheke nach Kantonen",
+      "publisher": "pharmaSuisse",
+      "doc_type": "Industry overview (PDF, 1 p.)",
+      "language": "DE",
+      "version": "Stand 11.11.2026",
+      "purpose": "Overview of which vaccines pharmacies may give in each canton. Second source for the cantonal table.",
+      "source_url": "https://pharmasuisse.org/system/files/media/documents/2026-11/261111_Erlaubte%20Impfungen%20in%20der%20Apotheke%20nach%20Kantonen.pdf",
+      "retrieved_on": "02.12.2026"
+    },
+    {
+      "id": "D05",
+      "category": "official_federal_document",
+      "authority_tier": 1,
+      "folder": "01_Official_documents",
+      "file_name": "BAG_Bulletin_2026_RSV_Impfempfehlung.pdf",
+      "title": "Empfehlungen zur Impfung und Immunisierung gegen das Respiratorische Synzytial-Virus (RSV), Update 2026 (BAG Bulletin 2026, 1, 36–88)",
+      "publisher": "BAG / EKIF",
+      "doc_type": "Official bulletin (web page saved as PDF, 12 p.)",
+      "language": "DE",
+      "version": "Published 29.09.2026",
+      "purpose": "RSV recommendation for older adults and risk groups, and reimbursement status (not reimbursed for non-pregnant persons for now).",
+      "source_url": "https://www.bag.admin.ch/de/bag-bulletin-2026-1-36",
+      "retrieved_on": "02.12.2026"
+    },
+    {
+      "id": "T01",
+      "category": "curated_cantonal_law_table",
+      "authority_tier": 2,
+      "folder": "(root)",
+      "file_name": "02_Cantonal_table.xlsx",
+      "title": "Cantonal table: vaccinations allowed in pharmacies (8 vaccines × 26 cantons)",
+      "publisher": "START Global, based on cantonal law and pharmaSuisse",
+      "doc_type": "Data table (Excel)",
+      "language": "EN",
+      "version": "Freeze date 02.12.2026",
+      "purpose": "Which of the 8 case vaccines a pharmacy may give in each canton, minimum age, conditions, source per row. Cantonal text prevails over pharmaSuisse.",
+      "source_url": "Cantonal sources listed per row in sheet 'Rules'",
+      "retrieved_on": "02.12.2026"
+    },
+    {
+      "id": "B1.1",
+      "category": "fictional_vaccination_booklet",
+      "authority_tier": 4,
+      "folder": "03_Vaccination_booklets",
+      "file_name": "B1_Meier_p1-2.jpg",
+      "title": "Vaccination booklet B1 (ZH), pages 1-2",
+      "publisher": "START Global (fictional)",
+      "doc_type": "Image (JPG)",
+      "language": "DE entries",
+      "version": "Reference date 05.12.2026",
+      "purpose": "Fictional patient booklet photo for Part B (booklet reader). Not a real person.",
+      "source_url": "n/a (generated for the hackathon)",
+      "retrieved_on": "03.12.2026"
+    },
+    {
+      "id": "B1.2",
+      "category": "fictional_vaccination_booklet",
+      "authority_tier": 4,
+      "folder": "03_Vaccination_booklets",
+      "file_name": "B1_Meier_p3-4.jpg",
+      "title": "Vaccination booklet B1 (ZH), pages 3-4",
+      "publisher": "START Global (fictional)",
+      "doc_type": "Image (JPG)",
+      "language": "DE entries",
+      "version": "Reference date 05.12.2026",
+      "purpose": "Fictional patient booklet photo for Part B (booklet reader). Not a real person.",
+      "source_url": "n/a (generated for the hackathon)",
+      "retrieved_on": "03.12.2026"
+    },
+    {
+      "id": "B1.3",
+      "category": "fictional_vaccination_booklet",
+      "authority_tier": 4,
+      "folder": "03_Vaccination_booklets",
+      "file_name": "B1_Meier_p5-6.jpg",
+      "title": "Vaccination booklet B1 (ZH), pages 5-6",
+      "publisher": "START Global (fictional)",
+      "doc_type": "Image (JPG)",
+      "language": "DE entries",
+      "version": "Reference date 05.12.2026",
+      "purpose": "Fictional patient booklet photo for Part B (booklet reader). Not a real person.",
+      "source_url": "n/a (generated for the hackathon)",
+      "retrieved_on": "03.12.2026"
+    },
+    {
+      "id": "B2.1",
+      "category": "fictional_vaccination_booklet",
+      "authority_tier": 4,
+      "folder": "03_Vaccination_booklets",
+      "file_name": "B2_Rochat_p1-2.jpg",
+      "title": "Vaccination booklet B2 (NE), pages 1-2",
+      "publisher": "START Global (fictional)",
+      "doc_type": "Image (JPG)",
+      "language": "FR entries",
+      "version": "Reference date 05.12.2026",
+      "purpose": "Fictional patient booklet photo for Part B (booklet reader). Not a real person.",
+      "source_url": "n/a (generated for the hackathon)",
+      "retrieved_on": "03.12.2026"
+    },
+    {
+      "id": "B2.2",
+      "category": "fictional_vaccination_booklet",
+      "authority_tier": 4,
+      "folder": "03_Vaccination_booklets",
+      "file_name": "B2_Rochat_p3-4.jpg",
+      "title": "Vaccination booklet B2 (NE), pages 3-4",
+      "publisher": "START Global (fictional)",
+      "doc_type": "Image (JPG)",
+      "language": "FR entries",
+      "version": "Reference date 05.12.2026",
+      "purpose": "Fictional patient booklet photo for Part B (booklet reader). Not a real person.",
+      "source_url": "n/a (generated for the hackathon)",
+      "retrieved_on": "03.12.2026"
+    },
+    {
+      "id": "B3.1",
+      "category": "fictional_vaccination_booklet",
+      "authority_tier": 4,
+      "folder": "03_Vaccination_booklets",
+      "file_name": "B3_Zbinden_p1-2.jpg",
+      "title": "Vaccination booklet B3 (BE), pages 1-2",
+      "publisher": "START Global (fictional)",
+      "doc_type": "Image (JPG)",
+      "language": "DE entries",
+      "version": "Reference date 05.12.2026",
+      "purpose": "Fictional patient booklet photo for Part B (booklet reader). Not a real person.",
+      "source_url": "n/a (generated for the hackathon)",
+      "retrieved_on": "03.12.2026"
+    },
+    {
+      "id": "B3.2",
+      "category": "fictional_vaccination_booklet",
+      "authority_tier": 4,
+      "folder": "03_Vaccination_booklets",
+      "file_name": "B3_Zbinden_p3-4.jpg",
+      "title": "Vaccination booklet B3 (BE), pages 3-4",
+      "publisher": "START Global (fictional)",
+      "doc_type": "Image (JPG)",
+      "language": "DE entries",
+      "version": "Reference date 05.12.2026",
+      "purpose": "Fictional patient booklet photo for Part B (booklet reader). Not a real person.",
+      "source_url": "n/a (generated for the hackathon)",
+      "retrieved_on": "03.12.2026"
+    },
+    {
+      "id": "B3.3",
+      "category": "fictional_vaccination_booklet",
+      "authority_tier": 4,
+      "folder": "03_Vaccination_booklets",
+      "file_name": "B3_Zbinden_p5-6.jpg",
+      "title": "Vaccination booklet B3 (BE), pages 5-6",
+      "publisher": "START Global (fictional)",
+      "doc_type": "Image (JPG)",
+      "language": "DE entries",
+      "version": "Reference date 05.12.2026",
+      "purpose": "Fictional patient booklet photo for Part B (booklet reader). Not a real person.",
+      "source_url": "n/a (generated for the hackathon)",
+      "retrieved_on": "03.12.2026"
+    },
+    {
+      "id": "B4.1",
+      "category": "fictional_vaccination_booklet",
+      "authority_tier": 4,
+      "folder": "03_Vaccination_booklets",
+      "file_name": "B4_Furrer_p1-2.jpg",
+      "title": "Vaccination booklet B4 (VS), pages 1-2",
+      "publisher": "START Global (fictional)",
+      "doc_type": "Image (JPG)",
+      "language": "DE entries",
+      "version": "Reference date 05.12.2026",
+      "purpose": "Fictional patient booklet photo for Part B (booklet reader). Not a real person.",
+      "source_url": "n/a (generated for the hackathon)",
+      "retrieved_on": "03.12.2026"
+    },
+    {
+      "id": "B4.2",
+      "category": "fictional_vaccination_booklet",
+      "authority_tier": 4,
+      "folder": "03_Vaccination_booklets",
+      "file_name": "B4_Furrer_p3-4.jpg",
+      "title": "Vaccination booklet B4 (VS), pages 3-4",
+      "publisher": "START Global (fictional)",
+      "doc_type": "Image (JPG)",
+      "language": "DE entries",
+      "version": "Reference date 05.12.2026",
+      "purpose": "Fictional patient booklet photo for Part B (booklet reader). Not a real person.",
+      "source_url": "n/a (generated for the hackathon)",
+      "retrieved_on": "03.12.2026"
+    },
+    {
+      "id": "B5.1",
+      "category": "fictional_vaccination_booklet",
+      "authority_tier": 4,
+      "folder": "03_Vaccination_booklets",
+      "file_name": "B5_Morand_p1-2.jpg",
+      "title": "Vaccination booklet B5 (VD), pages 1-2",
+      "publisher": "START Global (fictional)",
+      "doc_type": "Image (JPG)",
+      "language": "FR entries",
+      "version": "Reference date 05.12.2026",
+      "purpose": "Fictional patient booklet photo for Part B (booklet reader). Not a real person.",
+      "source_url": "n/a (generated for the hackathon)",
+      "retrieved_on": "03.12.2026"
+    },
+    {
+      "id": "B5.2",
+      "category": "fictional_vaccination_booklet",
+      "authority_tier": 4,
+      "folder": "03_Vaccination_booklets",
+      "file_name": "B5_Morand_p3-4.jpg",
+      "title": "Vaccination booklet B5 (VD), pages 3-4",
+      "publisher": "START Global (fictional)",
+      "doc_type": "Image (JPG)",
+      "language": "FR entries",
+      "version": "Reference date 05.12.2026",
+      "purpose": "Fictional patient booklet photo for Part B (booklet reader). Not a real person.",
+      "source_url": "n/a (generated for the hackathon)",
+      "retrieved_on": "03.12.2026"
+    },
+    {
+      "id": "L01",
+      "category": "external_reference_link",
+      "authority_tier": 3,
+      "folder": "Links only (no file)",
+      "file_name": "–",
+      "title": "Infovac – Swiss vaccination information",
+      "publisher": "Infovac (Univ. Geneva)",
+      "doc_type": "Website",
+      "language": "DE/FR/IT",
+      "version": "Live",
+      "purpose": "Plain-language vaccine information for the patient explainer (Part A).",
+      "source_url": "https://www.infovac.ch",
+      "retrieved_on": "02.12.2026"
+    },
+    {
+      "id": "L02",
+      "category": "external_reference_link",
+      "authority_tier": 3,
+      "folder": "Links only (no file)",
+      "file_name": "–",
+      "title": "Swissmedicinfo – product information",
+      "publisher": "Swissmedic / HCI",
+      "doc_type": "Database",
+      "language": "DE/FR/IT",
+      "version": "Live",
+      "purpose": "Official product information (SmPC, patient leaflet) per vaccine brand.",
+      "source_url": "https://www.swissmedicinfo.ch",
+      "retrieved_on": "02.12.2026"
+    },
+    {
+      "id": "L03",
+      "category": "external_reference_link",
+      "authority_tier": 3,
+      "folder": "Links only (no file)",
+      "file_name": "–",
+      "title": "BAG – Schweizerischer Impfplan (web page)",
+      "publisher": "BAG",
+      "doc_type": "Web page",
+      "language": "DE/FR/IT",
+      "version": "Live",
+      "purpose": "Landing page for the vaccination plan and updates.",
+      "source_url": "https://www.bag.admin.ch/de/schweizerischer-impfplan",
+      "retrieved_on": "02.12.2026"
+    },
+    {
+      "id": "L04",
+      "category": "external_reference_link",
+      "authority_tier": 3,
+      "folder": "Links only (no file)",
+      "file_name": "–",
+      "title": "BAG – Prophylaktische Impfungen (OKP)",
+      "publisher": "BAG",
+      "doc_type": "Web page",
+      "language": "DE/FR/IT",
+      "version": "Live",
+      "purpose": "Landing page for reimbursement of vaccinations under KLV Art. 12a.",
+      "source_url": "https://www.bag.admin.ch/de/prophylaktische-impfungen",
+      "retrieved_on": "02.12.2026"
+    }
+  ],
+  "passages": [
+    {
+      "passage_id": "D01-P01",
+      "source_id": "D01",
+      "document_title": "Schweizerischer Impfplan 2026, Stand Februar 2026",
+      "pages": [
+        8
+      ],
+      "section": "Kapitel 1: Impfkategorien & Altersangaben",
+      "tables_referenced": [
+        "Tabelle 1"
+      ],
+      "vaccine_ids": [
+        "influenza",
+        "covid19",
+        "fsme",
+        "herpes_zoster",
+        "dtpa",
+        "pneumococcal",
+        "meningococcal",
+        "rsv",
+        "mmr",
+        "varicella",
+        "hepatitis_b",
+        "hpv"
+      ],
+      "verbatim_de": "Die Angabe einer Altersspanne in Jahren (z. B. 11–15 Jahre) schliesst immer das obere genannte Jahr bis zum Tag vor dem nächsten Geburtstag mit ein (d. h. 11–15 Jahre entspricht ab dem 11. Geburtstag bis zum Tag vor dem 16. Geburtstag).",
+      "localized_summaries": {
+        "EN": "An age range X–Y years always includes year Y up to the day before the (Y+1)th birthday (e.g., 11–19 years means from the 11th birthday up to the day before the 20th birthday).",
+        "ES": "Un rango de edad X–Y años siempre incluye el año Y hasta el día anterior al cumpleaños (Y+1) (p. ej., 11–19 años abarca hasta el día previo a cumplir 20 años).",
+        "DE": "Eine Altersspanne X–Y Jahre schliesst das Jahr Y jeweils bis zum Tag vor dem (Y+1). Geburtstag ein (z. B. 11–19 Jahre = bis zum Tag vor dem 20. Geburtstag).",
+        "FR": "Une tranche d'âge X–Y ans inclut toujours l'année Y jusqu'à la veille du (Y+1)e anniversaire (p. ex. 11–19 ans = jusqu'à la veille du 20e anniversaire).",
+        "IT": "Una fascia d'età X–Y anni include sempre l'anno Y fino al giorno precedente il (Y+1)° compleanno (es. 11–19 anni = fino alla vigilia del 20° compleanno)."
+      }
+    },
+    {
+      "passage_id": "D01-P02",
+      "source_id": "D01",
+      "document_title": "Schweizerischer Impfplan 2026, Stand Februar 2026",
+      "pages": [
+        7,
+        12,
+        15
+      ],
+      "section": "Kapitel 1b & 2.1: Basisimpfungen Diphtherie, Tetanus, Pertussis (dT/dTpa) & Fussnote 13",
+      "tables_referenced": [
+        "Tabelle 1"
+      ],
+      "vaccine_ids": [
+        "dtpa"
+      ],
+      "verbatim_de": "Auffrischimpfungen im Erwachsenenalter: mit 25 Jahren (1 Dosis dTpa), mit 45 Jahren (dT) und mit 65 Jahren (dT), danach alle 10 Jahre (dT; bei Immunschwäche alle 10 Jahre). Massgebend für das Intervall zur nächsten Auffrischimpfung ist das Alter bei Verabreichung der letzten Dosis (16–24 J.: 10 J.; 25–64 J.: 20 J.; >=65 J.: 10 J.). 1 Dosis dTpa in jeder Schwangerschaft (ab 2. Trimenon, ideal 13.–26. SSW) sowie bei regelmässigem Kontakt zu Säuglingen < 6 Monaten. Monovalente oder kombinierte dT-Impfstoffe ohne Pertussis/Polio sind in der Schweiz derzeit nicht verfügbar (Fussnote 13: dTpa oder dT-IPV verwenden).",
+      "localized_summaries": {
+        "EN": "Adult dT/dTpa booster intervals depend on age at the previous dose: 16–24y -> +10y, 25–64y -> +20y (+10y if immunodeficient), >=65y -> +10y. Give 1 dTpa at age 25, in every pregnancy (>=13 GW), and for <6m infant contact (if last pa >=10y). Plain dT is unavailable in Switzerland; use dTpa or dT-IPV.",
+        "ES": "El intervalo del refuerzo dT/dTpa depende de la edad al recibir la dosis previa: 16–24a -> +10a, 25–64a -> +20a (+10a en inmunodepresión), >=65a -> +10a. Administrar 1 dTpa a los 25 años, en cada embarazo (>=13 SG) y ante contacto con lactantes <6m. dT simple no está disponible en Suiza.",
+        "DE": "Das dT/dTpa-Auffrischintervall richtet sich nach dem Alter bei der letzten Dosis: 16–24 J. -> +10 J., 25–64 J. -> +20 J. (bei Immunschwäche +10 J.), >=65 J. -> +10 J. 1x dTpa mit 25 J., in jeder Schwangerschaft (>=13. SSW) und bei Säuglingskontakt <6 M.; dT ohne pa/IPV ist in CH nicht verfügbar.",
+        "FR": "L'intervalle de rappel dT/dTpa dépend de l'âge lors de la dose précédente : 16–24 ans -> +10 ans, 25–64 ans -> +20 ans (+10 ans si immunodéficience), >=65 ans -> +10 ans. 1 dose dTpa à 25 ans, à chaque grossesse (>=13 SA) et contact nourrisson <6 mois ; dT seul indisponible en Suisse.",
+        "IT": "L'intervallo di richiamo dT/dTpa dipende dall'età all'ultima dose: 16–24 a. -> +10 a., 25–64 a. -> +20 a. (+10 a. se immunodeficienza), >=65 a. -> +10 a. 1 dose dTpa a 25 anni, in ogni gravidanza (>=13 SG) e contatto con lattanti <6 mesi; dT singolo non disponibile in Svizzera."
+      }
+    },
+    {
+      "passage_id": "D01-P03",
+      "source_id": "D01",
+      "document_title": "Schweizerischer Impfplan 2026, Stand Februar 2026",
+      "pages": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "section": "Kapitel 2.2 & 3.1a: Nachholimpfungen & Grundregel «Jede Dosis zählt»",
+      "tables_referenced": [
+        "Tabelle 2",
+        "Tabelle 3",
+        "Tabelle 4"
+      ],
+      "vaccine_ids": [
+        "dtpa",
+        "fsme",
+        "mmr",
+        "hepatitis_b",
+        "hpv",
+        "meningococcal"
+      ],
+      "verbatim_de": "Jede dokumentierte Impfdosis zählt! Eine unterbrochene Impfserie muss grundsätzlich nicht von vorne begonnen werden, sondern wird mit den fehlenden Dosen vervollständigt. Bei unbekanntem Impfstatus (keine Dokumentation): 1 Dosis dTpa(-IPV) verabreichen und nach 4 Wochen Antikörper gegen Tetanustoxoid (IgG) bestimmen, um über weitere Dosen (0 vs. 2 Dosen nach 2 und 8 Monaten) zu entscheiden.",
+      "localized_summaries": {
+        "EN": "Every documented dose counts: never restart an interrupted vaccination series; complete only the missing doses. When vaccination status is undocumented/unknown, give 1 dose dTpa(-IPV) and measure anti-tetanus toxoid IgG 4 weeks later (Table 4).",
+        "ES": "Cada dosis documentada cuenta: nunca reinicie una serie interrumpida; administre solo las dosis faltantes. Si el estado vacunal es desconocido, administre 1 dosis de dTpa(-IPV) y mida IgG antitetánica a las 4 semanas (Tabla 4).",
+        "DE": "Jede dokumentierte Impfdosis zählt: Unterbrochene Serien nie neu starten, sondern fehlende Dosen nachholen. Bei unbekanntem Impfstatus 1x dTpa(-IPV) geben und nach 4 Wochen Anti-Tetanustoxoid-IgG bestimmen (Tabelle 4).",
+        "FR": "Chaque dose documentée compte : ne jamais recommencer une série interrompue, compléter uniquement les doses manquantes. Si le statut vaccinal est inconnu, administrer 1 dose dTpa(-IPV) puis doser les IgG antitétaniques à 4 semaines (Tableau 4).",
+        "IT": "Ogni dose documentata conta: non ricominciare mai un ciclo interrotto, completare solo le dosi mancanti. Se lo stato vaccinale è sconosciuto, somministrare 1 dose dTpa(-IPV) e dosare le IgG antitetaniche dopo 4 settimane (Tabella 4)."
+      }
+    },
+    {
+      "passage_id": "D01-P04",
+      "source_id": "D01",
+      "document_title": "Schweizerischer Impfplan 2026, Stand Februar 2026",
+      "pages": [
+        13,
+        14,
+        17
+      ],
+      "section": "Kapitel 1b, 1c & 2.2: MMR, Varizellen, Hepatitis B, HPV",
+      "tables_referenced": [
+        "Tabelle 1",
+        "Tabelle 2"
+      ],
+      "vaccine_ids": [
+        "mmr",
+        "varicella",
+        "hepatitis_b",
+        "hpv"
+      ],
+      "verbatim_de": "MMR-Nachholimpfung (2 Dosen im Abstand von mind. 1 Monat) für alle nach 1963 geborenen nicht immunen Erwachsenen; Lebendimpfstoffe (MMR, Varizellen) sind in der Schwangerschaft und bei schwerer Immunschwäche kontraindiziert. HPV: 11–14 Jahre (2 Dosen, 0 und 6 Monate), 15–26 Jahre (3 Dosen, 0, 2, 6 Monate). Hepatitis B: 3 Dosen (0, 1, 6 Monate) oder im Alter von 11–15 Jahren 2 Erwachsenendosen (0, 6 Monate).",
+      "localized_summaries": {
+        "EN": "MMR catch-up (2 doses >=1 month apart) applies to non-immune adults born after 1963; live vaccines (MMR, varicella) are contraindicated in pregnancy and severe immunosuppression. HPV covers ages 11–26y (2 doses if started <15th birthday; 3 doses >=15y). HBV uses 3 doses (0, 1, 6m) or 2 adult doses at 11–15y (0, 6m).",
+        "ES": "Recuperación triple vírica MMR (2 dosis con >=1 mes) para nacidos después de 1963; vacunas vivas contraindicadas en embarazo e inmunodepresión grave. VPH: 11–26 años (2 dosis si inicia <15 años; 3 dosis >=15 años). Hepatitis B: 3 dosis (0, 1, 6m) o 2 dosis de adulto entre 11–15 años (0, 6m).",
+        "DE": "MMR-Nachholimpfung (2 Dosen >=1 Monat Abstand) für nach 1963 Geborene; Lebendimpfstoffe in Schwangerschaft und bei schwerer Immunschwäche kontraindiziert. HPV für 11–26 J. (2 Dosen bei Start <15. Geburtstag; ab 15 J. 3 Dosen). HBV: 3 Dosen (0, 1, 6 M.) oder mit 11–15 J. 2 Erwachsenendosen (0, 6 M.).",
+        "FR": "Rattrapage ROR (2 doses à >=1 mois) pour les adultes nés après 1963 ; vaccins vivants contre-indiqués pendant la grossesse et l'immunodépression sévère. HPV : 11–26 ans (2 doses si début <15e anniversaire ; 3 doses dès 15 ans). VHB : 3 doses (0, 1, 6 mois) ou 2 doses adultes à 11–15 ans (0, 6 mois).",
+        "IT": "Recupero MPR (2 dosi a >=1 mese) per i nati dopo il 1963; vaccini vivi controindicati in gravidanza e immunodepressione grave. HPV: 11–26 anni (2 dosi se iniziato <15° compleanno; 3 dosi da 15 anni). HBV: 3 dosi (0, 1, 6 mesi) o 2 dosi adulti a 11–15 anni (0, 6 mesi)."
+      }
+    },
+    {
+      "passage_id": "D01-P05",
+      "source_id": "D01",
+      "document_title": "Schweizerischer Impfplan 2026, Stand Februar 2026",
+      "pages": [
+        15,
+        16,
+        26
+      ],
+      "section": "Kapitel 1c & 1d: Herpes zoster (Subunit-Impfstoff Shingrix)",
+      "tables_referenced": [
+        "Tabelle 1",
+        "Tabelle 7"
+      ],
+      "vaccine_ids": [
+        "herpes_zoster"
+      ],
+      "verbatim_de": "Ergänzende Impfung gegen Herpes zoster mit dem adjuvantierten Subunit-Impfstoff (Shingrix): 2 Dosen im Abstand von 2 Monaten (Mindestabstand 1 Monat) für alle Personen ab 65 Jahren; Risikogruppenimpfung ab 50 Jahren bei aktueller oder zukünftiger Immunschwäche sowie ab 18 Jahren bei schwerer Immunschwäche.",
+      "localized_summaries": {
+        "EN": "Herpes zoster subunit vaccine (Shingrix) requires 2 doses 2 months apart (minimum interval 1 month) for all adults >=65y, immunodeficient patients >=50y, and severely immunosuppressed adults >=18y.",
+        "ES": "La vacuna de subunidades contra herpes zóster (Shingrix) requiere 2 dosis separadas por 2 meses (intervalo mínimo 1 mes) para adultos >=65 años, inmunodeprimidos >=50 años e inmunodepresión grave >=18 años.",
+        "DE": "Herpes-zoster-Subunit-Impfung (Shingrix): 2 Dosen im Abstand von 2 Monaten (Mindestabstand 1 Monat) für alle ab 65 J., bei Immunschwäche ab 50 J. und bei schwerer Immunschwäche ab 18 J.",
+        "FR": "Le vaccin sous-unitaire contre le zona (Shingrix) comprend 2 doses à 2 mois d'intervalle (minimum 1 mois) dès 65 ans, dès 50 ans en cas d'immunodéficience et dès 18 ans en cas d'immunodépression sévère.",
+        "IT": "Il vaccino a subunità contro l'herpes zoster (Shingrix) prevede 2 dosi a distanza di 2 mesi (minimo 1 mese) per tutti >=65 anni, immunodeficienza >=50 anni e immunodepressione grave >=18 anni."
+      }
+    },
+    {
+      "passage_id": "D01-P06",
+      "source_id": "D01",
+      "document_title": "Schweizerischer Impfplan 2026, Stand Februar 2026",
+      "pages": [
+        16,
+        19,
+        27
+      ],
+      "section": "Kapitel 1c & 1d: Pneumokokken-Konjugatimpfung (PCV)",
+      "tables_referenced": [
+        "Tabelle 1",
+        "Tabelle 8"
+      ],
+      "vaccine_ids": [
+        "pneumococcal"
+      ],
+      "verbatim_de": "Ergänzende Impfung gegen Pneumokokken für alle Personen ab 65 Jahren sowie Risikogruppen: 1 Einzeldosis eines höhervalenten Konjugatimpfstoffs (PCV, z. B. PCV20 oder PCV21). Personen, die früher mit dem Polysaccharidimpfstoff PPV23 (Pneumovax 23) geimpft wurden, gelten nicht als PCV-geimpft und erhalten 1 Dosis PCV im Mindestabstand von 12 Monaten nach PPV23.",
+      "localized_summaries": {
+        "EN": "Pneumococcal vaccination recommends 1 single conjugate PCV dose (PCV20/PCV21) for all adults >=65y and risk groups. Prior PPV23 (Pneumovax 23) does NOT count as PCV vaccination; give 1 PCV dose >=12 months after PPV23.",
+        "ES": "Se recomienda 1 dosis única conjugada antineumocócica (PCV20/PCV21) en >=65 años y grupos de riesgo. Una dosis previa de PPV23 (Pneumovax 23) NO equivale a PCV: administrar 1 dosis de PCV >=12 meses después.",
+        "DE": "1 Einzeldosis Pneumokokken-Konjugatimpfstoff (PCV) für alle ab 65 J. und Risikogruppen. Eine frühere PPV23-Impfung (Pneumovax 23) gilt nicht als PCV-Schutz; 1x PCV im Abstand von >=12 Monaten nach PPV23 empfohlen.",
+        "FR": "1 dose unique de vaccin pneumococcique conjugué (PCV) dès 65 ans et groupes à risque. Un vaccin antérieur PPV23 (Pneumovax 23) ne remplace pas le PCV : administrer 1 dose de PCV >=12 mois après PPV23.",
+        "IT": "1 dose singola di vaccino pneumococcico coniugato (PCV) per >=65 anni e gruppi a rischio. Una precedente dose di PPV23 (Pneumovax 23) non equivale al PCV: somministrare 1 dose di PCV >=12 mesi dopo PPV23."
+      }
+    },
+    {
+      "passage_id": "D01-P07",
+      "source_id": "D01",
+      "document_title": "Schweizerischer Impfplan 2026, Stand Februar 2026",
+      "pages": [
+        14,
+        18,
+        28
+      ],
+      "section": "Kapitel 1c & 2.2: Meningokokken (MCV-ACWY und 4CMenB)",
+      "tables_referenced": [
+        "Tabelle 1",
+        "Tabelle 2",
+        "Tabelle 8"
+      ],
+      "vaccine_ids": [
+        "meningococcal"
+      ],
+      "verbatim_de": "Ergänzende Impfung für Jugendliche von 11–19 Jahren (Nachholimpfung bis zum 20. Geburtstag): 1 Dosis MCV-ACWY sowie 2 Dosen 4CMenB (Bexsero; bei Nachholimpfung im Alter von 16–19 Jahren 2 Dosen im Mindestabstand von 1 Monat, Schema 0, 1–2 Monate).",
+      "localized_summaries": {
+        "EN": "Adolescents/young adults aged 11–19y (up to the day before the 20th birthday) are recommended 1 dose MCV-ACWY plus 2 doses 4CMenB (Bexsero, minimum interval 1 month for 16–19y catch-up).",
+        "ES": "Entre 11–19 años (hasta el día antes de cumplir 20 años) se recomienda 1 dosis de MCV-ACWY más 2 dosis de 4CMenB (Bexsero, intervalo mínimo de 1 mes para recuperación entre 16–19 años).",
+        "DE": "Für Jugendliche von 11–19 Jahren (bis zum Tag vor dem 20. Geburtstag): 1 Dosis MCV-ACWY plus 2 Dosen 4CMenB (Bexsero; bei Nachholimpfung mit 16–19 J. Mindestabstand 1 Monat).",
+        "FR": "Pour les jeunes de 11–19 ans (jusqu'à la veille du 20e anniversaire) : 1 dose MCV-ACWY et 2 doses 4CMenB (Bexsero ; intervalle minimal d'1 mois en rattrapage à 16–19 ans).",
+        "IT": "Per i giovani di 11–19 anni (fino alla vigilia del 20° compleanno): 1 dose MCV-ACWY e 2 dosi 4CMenB (Bexsero; intervallo minimo di 1 mese per il recupero a 16–19 anni)."
+      }
+    },
+    {
+      "passage_id": "D01-P08",
+      "source_id": "D01",
+      "document_title": "Schweizerischer Impfplan 2026, Stand Februar 2026",
+      "pages": [
+        16,
+        29
+      ],
+      "section": "Kapitel 1d: Frühsommer-Meningoenzephalitis (FSME / TBE)",
+      "tables_referenced": [
+        "Tabelle 9"
+      ],
+      "vaccine_ids": [
+        "fsme"
+      ],
+      "verbatim_de": "Die ganze Schweiz mit Ausnahme des Kantons Tessin gilt als FSME-Risikogebiet. Impfung empfohlen für alle Personen ab 3 Jahren mit Exposition im Risikogebiet: Grundimmunisierung mit 3 Dosen (0, 1 Monat, 5–12 bzw. 9–12 Monate je nach Impfstoff), Auffrischimpfungen alle 10 Jahre.",
+      "localized_summaries": {
+        "EN": "All of Switzerland except Canton Ticino (TI) is an FSME risk area. Recommended from age 3y with exposure: 3-dose primary series (0, 1m, 6–12m) followed by boosters every 10 years; incomplete 2-dose series needs only Dose 3.",
+        "ES": "Toda Suiza excepto el cantón del Tesino (TI) es zona de riesgo de FSME. Recomendada desde los 3 años con exposición: serie primaria de 3 dosis (0, 1m, 6–12m) y refuerzos cada 10 años; con 2 dosis solo falta la 3.ª dosis.",
+        "DE": "Die ganze Schweiz ausser dem Kanton Tessin (TI) ist FSME-Risikogebiet. Ab 3 Jahren bei Exposition empfohlen: 3 Dosen Grundimmunisierung (0, 1 M., 6–12 M.), Auffrischung alle 10 Jahre; nach 2 Dosen nur 3. Dosis nachholen.",
+        "FR": "Toute la Suisse sauf le Tessin (TI) est zone à risque FSME. Recommandé dès 3 ans en cas d'exposition : primovaccination en 3 doses (0, 1 m, 6–12 m) puis rappel tous les 10 ans ; après 2 doses, ne faire que la 3e dose.",
+        "IT": "Tutta la Svizzera tranne il Canton Ticino (TI) è zona a rischio FSME. Raccomandato dai 3 anni in caso di esposizione: ciclo primario a 3 dosi (0, 1 m, 6–12 m) e richiamo ogni 10 anni; dopo 2 dosi recuperare solo la 3ª dose."
+      }
+    },
+    {
+      "passage_id": "D01-P09",
+      "source_id": "D01",
+      "document_title": "Schweizerischer Impfplan 2026, Stand Februar 2026",
+      "pages": [
+        7,
+        15,
+        16,
+        30,
+        31
+      ],
+      "section": "Kapitel 1d & Fussnote 18: Saisonale Influenza und COVID-19",
+      "tables_referenced": [
+        "Tabelle 10",
+        "Tabelle 11"
+      ],
+      "vaccine_ids": [
+        "influenza",
+        "covid19"
+      ],
+      "verbatim_de": "Influenza: jährliche Impfung im Herbst/Winter (ab Mitte Oktober) für Personen >=65 Jahre (Hochdosis-Impfstoff empfohlen für alle >=75 Jahre sowie 65–74 Jahre mit weiterem Risikofaktor, Fussnote 18), Schwangere und Wöchnerinnen (bis 4 Wochen postpartal) sowie chronisch Kranke. COVID-19: 1 Dosis im Herbst/Winter (Mindestabstand 6 Monate zur letzten Dosis/Infektion) für Personen >=65 Jahre, Schwangere (ab 2. Trimenon), Personen >=16 J. mit Trisomie 21 und Personen mit bestimmten chronischen Erkrankungen; für gesunde Personen <65 Jahren nicht empfohlen.",
+      "localized_summaries": {
+        "EN": "Influenza: annual autumn/winter dose for >=65y (high-dose vaccine preferred for >=75y and 65–74y with risk), pregnancy/<=4w postpartum, and chronic risk groups; optional self-pay for healthy <65y. COVID-19: autumn/winter dose (>=6m interval) for >=65y, pregnancy, Trisomy 21, and chronic risk; NOT recommended for healthy <65y.",
+        "ES": "Gripe: dosis anual otoño/invierno en >=65 años (alta dosis preferida en >=75 años y 65–74 con riesgo), embarazo/posparto <=4 sem y riesgo crónico; opcional de pago en sanos <65. COVID-19: otoño/invierno (>=6m) en >=65 años, embarazo, Trisomía 21 y riesgo crónico; NO recomendada en sanos <65.",
+        "DE": "Influenza: jährlich ab Oktober für >=65 J. (Hochdosis bevorzugt ab 75 J. und 65–74 J. mit Risiko), Schwangere/<=4 Wo. postpartal und Risikogruppen; für Gesunde <65 J. optional (Selbstzahler). COVID-19: Herbst/Winter (>=6 M. Abstand) für >=65 J., Schwangere, Trisomie 21, Risikogruppen; für Gesunde <65 J. nicht empfohlen.",
+        "FR": "Grippe : dose annuelle automne/hiver dès 65 ans (haute dose préférée dès 75 ans et 65–74 ans avec risque), grossesse/<=4 sem. post-partum et groupes à risque ; optionnelle à charge privée <65 ans sain. COVID-19 : automne/hiver (>=6 mois) dès 65 ans, grossesse, trisomie 21 et risques chroniques ; non recommandée <65 ans sain.",
+        "IT": "Influenza: dose annuale autunno/inverno per >=65 anni (alto dosaggio preferito >=75 anni e 65–74 con rischio), gravidanza/<=4 sett. post-partum e gruppi a rischio; opzionale a carico proprio <65 sani. COVID-19: autunno/inverno (>=6 mesi) per >=65 anni, gravidanza, trisomia 21 e rischio cronico; non raccomandata <65 sani."
+      }
+    },
+    {
+      "passage_id": "D02-P01",
+      "source_id": "D02",
+      "document_title": "Referenzdokument Prophylaktische Impfungen (KLV Art. 12a), Version vom 01.01.2027",
+      "pages": [
+        2,
+        3
+      ],
+      "section": "§1–§3: Geltungsbereich, Ausschluss Berufs-/Reiseindikation (Art. 12a Abs. 3 KLV) & Franchisebefreiung (Art. 12a Abs. 4 KLV)",
+      "tables_referenced": [],
+      "vaccine_ids": [
+        "influenza",
+        "covid19",
+        "fsme",
+        "herpes_zoster",
+        "dtpa",
+        "pneumococcal",
+        "meningococcal",
+        "rsv",
+        "hepatitis_a",
+        "hepatitis_b",
+        "rabies"
+      ],
+      "verbatim_de": "Gemäss Art. 12a Abs. 3 KLV übernimmt die OKP keine Kosten für Impfungen, die ausschliesslich aus beruflichen oder reisemedizinischen Gründen erfolgen. Gemäss Art. 12a Abs. 4 KLV sind die Leistungen nach Art. 12a KLV (Impfstoff und Impfberatung/Verabreichung) seit dem 1. Januar 2026 von der Franchise befreit; der Selbstbehalt (10 %) bleibt unverändert geschuldet.",
+      "localized_summaries": {
+        "EN": "Under Art. 12a para. 3 KLV, vaccinations solely for occupational or travel reasons are NOT covered by OKP. Under Art. 12a para. 4 KLV, covered vaccinations and related consultation are exempt from the deductible (franchise), while the 10% co-payment (Selbstbehalt) still applies.",
+        "ES": "Según el Art. 12a apdo. 3 KLV, el seguro básico (OKP) NO cubre vacunas indicadas solo por motivos laborales o de viaje. Según el Art. 12a apdo. 4 KLV, las vacunas cubiertas están exentas de franquicia, manteniéndose el copago del 10 % (Selbstbehalt).",
+        "DE": "Nach Art. 12a Abs. 3 KLV sind rein beruflich oder reisemedizinisch indizierte Impfungen von der OKP ausgeschlossen. Nach Art. 12a Abs. 4 KLV sind gedeckte Impfungen samt Beratung von der Franchise befreit; der Selbstbehalt (10 %) bleibt bestehen.",
+        "FR": "Selon l'art. 12a al. 3 OPAS, les vaccinations purement professionnelles ou de médecine des voyages ne sont PAS prises en charge par l'AOS. Selon l'art. 12a al. 4 OPAS, les vaccinations couvertes sont exemptées de la franchise, mais la quote-part de 10 % reste due.",
+        "IT": "Ai sensi dell'art. 12a cpv. 3 OPre, le vaccinazioni esclusivamente professionali o di medicina dei viaggi NON sono coperte dall'AOMS. Ai sensi dell'art. 12a cpv. 4 OPre, le vaccinazioni coperte sono esenti dalla franchigia; resta dovuta l'aliquota percentuale del 10 %."
+      }
+    },
+    {
+      "passage_id": "D02-P02",
+      "source_id": "D02",
+      "document_title": "Referenzdokument Prophylaktische Impfungen (KLV Art. 12a), Version vom 01.01.2027",
+      "pages": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "section": "§4.1–§4.3: Diphtherie, Tetanus, Pertussis (pa) und Poliomyelitis",
+      "tables_referenced": [],
+      "vaccine_ids": [
+        "dtpa"
+      ],
+      "verbatim_de": "§4.2 Pertussis: Kostenübernahme durch die OKP bei Grundimmunisierung, Auffrischimpfung im Alter von 25 Jahren, in jeder Schwangerschaft sowie für Eltern/Haushaltskontakte von Säuglingen unter 6 Monaten. Keine Kostenübernahme der Pertussis-Komponente bei ausschliesslich indirektem Kontakt bzw. Gelegenheitskontakt ausserhalb des Haushalts oder beruflicher Exposition.",
+      "localized_summaries": {
+        "EN": "OKP covers dT/IPV boosters and pertussis (pa) at age 25, in every pregnancy, and for parents/household contacts of infants <6 months. Pertussis vaccination solely for indirect/non-household infant contact or occupational exposure is NOT OKP-covered (§4.2).",
+        "ES": "El OKP cubre refuerzos dT/IPV y tosferina (pa) a los 25 años, en cada embarazo y en padres/convivientes de lactantes <6 meses. La tosferina solo por contacto indirecto fuera del hogar o laboral NO está cubierta por el OKP (§4.2).",
+        "DE": "Die OKP übernimmt dT/IPV-Auffrischungen sowie Pertussis (pa) mit 25 J., in jeder Schwangerschaft und für Eltern/Haushaltskontakte von Säuglingen <6 M. Keine OKP-Übernahme für Pertussis bei rein indirektem Kontakt ausserhalb des Haushalts (§4.2).",
+        "FR": "L'AOS couvre les rappels dT/IPV et la coqueluche (pa) à 25 ans, à chaque grossesse et pour les parents/contacts du ménage de nourrissons <6 mois. Pas de prise en charge AOS pour un contact indirect hors ménage (§4.2).",
+        "IT": "L'AOMS copre i richiami dT/IPV e la pertosse (pa) a 25 anni, in ogni gravidanza e per genitori/conviventi di lattanti <6 mesi. Nessuna copertura AOMS per contatto indiretto fuori dal nucleo familiare (§4.2)."
+      }
+    },
+    {
+      "passage_id": "D02-P03",
+      "source_id": "D02",
+      "document_title": "Referenzdokument Prophylaktische Impfungen (KLV Art. 12a), Version vom 01.01.2027",
+      "pages": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        18,
+        20
+      ],
+      "section": "§4.8–§4.12, §4.16, §4.19: Pneumokokken, Meningokokken, FSME, Influenza, Herpes zoster, COVID-19",
+      "tables_referenced": [],
+      "vaccine_ids": [
+        "pneumococcal",
+        "meningococcal",
+        "fsme",
+        "influenza",
+        "herpes_zoster",
+        "covid19"
+      ],
+      "verbatim_de": "§4.8 Pneumokokken: 1 Dosis Konjugatimpfstoff (PCV) für Personen >=65 Jahre und Risikogruppen durch OKP vergütet (auch >=12 Monate nach PPV23). §4.9–§4.10 Meningokokken ACWY & B: OKP-Vergütung im Alter von 11–19 Jahren (bis vor dem 20. Geburtstag) und bei Risikogruppen. §4.11 FSME: OKP-Vergütung ab 3 Jahren bei Exposition in der Schweiz ausserhalb TI. §4.12 Influenza & §4.19 COVID-19: OKP-Vergütung nur für >=65 Jahre, Schwangere und definierte Risikogruppen (nicht für gesunde <65 J.). §4.16 Herpes zoster: Shingrix (2 Dosen) vergütet ab 65 J., ab 50 J. mit Immunschwäche, ab 18 J. mit schwerer Immunschwäche.",
+      "localized_summaries": {
+        "EN": "OKP reimburses: PCV (1 dose >=65y or risk, including >=12m post-PPV23); Meningococcal ACWY & B at 11–19y (<20th birthday) or risk; FSME >=3y in CH outside TI; Influenza & COVID-19 for >=65y, pregnancy, and defined risk groups (NOT healthy <65y); Shingrix (2 doses) >=65y, >=50y immunodeficient, >=18y severe immunosuppression.",
+        "ES": "El OKP reembolsa: PCV (1 dosis >=65a o riesgo, incluso >=12m tras PPV23); Meningococo ACWY y B entre 11–19a (<20 cumpleaños) o riesgo; FSME >=3a en Suiza fuera de TI; Gripe y COVID-19 en >=65a, embarazo y riesgo (NO sanos <65a); Shingrix (2 dosis) >=65a, >=50a inmunodeprimidos, >=18a grave.",
+        "DE": "OKP-Vergütung: PCV (1 Dosis >=65 J./Risiko, auch >=12 M. nach PPV23); Meningokokken ACWY & B mit 11–19 J. (<20. Geburtstag)/Risiko; FSME ab 3 J. ausserhalb TI; Influenza & COVID-19 für >=65 J., Schwangere, Risikogruppen (nicht Gesunde <65 J.); Shingrix (2 Dosen) >=65 J., >=50 J. Immunschwäche, >=18 J. schwere Immunschwäche.",
+        "FR": "Remboursement AOS : PCV (1 dose >=65 ans/risque, même >=12 mois après PPV23) ; Méningocoques ACWY & B de 11–19 ans (<20e anniversaire)/risque ; FSME dès 3 ans hors TI ; Grippe & COVID-19 dès 65 ans, grossesse et risque (pas <65 ans sain) ; Shingrix (2 doses) >=65 ans, >=50 ans immunodéficience, >=18 ans sévère.",
+        "IT": "Rimborso AOMS: PCV (1 dose >=65 anni/rischio, anche >=12 mesi dopo PPV23); Meningococchi ACWY & B a 11–19 anni (<20° compleanno)/rischio; FSME da 3 anni fuori TI; Influenza & COVID-19 per >=65 anni, gravidanza e rischio (non <65 sani); Shingrix (2 dosi) >=65 anni, >=50 immunodeficienza, >=18 grave."
+      }
+    },
+    {
+      "passage_id": "D02-P04",
+      "source_id": "D02",
+      "document_title": "Referenzdokument Prophylaktische Impfungen (KLV Art. 12a), Version vom 01.01.2027",
+      "pages": [
+        21
+      ],
+      "section": "§4.20: Respiratorisches Synzytial-Virus (RSV)",
+      "tables_referenced": [],
+      "vaccine_ids": [
+        "rsv"
+      ],
+      "verbatim_de": "§4.20 RSV: Kostenübernahme durch die OKP für die maternale RSV-Impfung (Abrysvo, 1 Dosis in der 32. bis 36. Schwangerschaftswoche bei errechnetem Geburtstermin von Oktober bis März) sowie für die passive Immunisierung von Säuglingen (Nirsevimab). Keine Kostenübernahme durch die OKP für die RSV-Impfung von älteren Erwachsenen (>=75 Jahre) und erwachsenen Risikogruppen (60–74 bzw. 18–59 Jahre).",
+      "localized_summaries": {
+        "EN": "Maternal RSV vaccination (Abrysvo, 32–36 GW, Oct–Mar due date) IS covered by OKP (physician order required in pharmacy due to pregnancy). RSV vaccination for adults >=75y and adult risk groups is NOT covered by OKP (self-pay or supplemental insurance).",
+        "ES": "La vacuna materna frente al VRS (Abrysvo, 32–36 SG, parto oct–mar) SÍ está cubierta por el OKP (requiere prescripción médica en farmacia por embarazo). La vacuna VRS en adultos >=75 años y grupos de riesgo adultos NO está cubierta por el OKP (pago propio o seguro complementario).",
+        "DE": "Maternale RSV-Impfung (Abrysvo, 32.–36. SSW, Geburtstermin Okt.–März) ist OKP-gedeckt (in der Apotheke wegen Schwangerschaft nur auf ärztliche Anordnung). Die RSV-Impfung für Erwachsene >=75 J. und erwachsene Risikogruppen wird NICHT von der OKP übernommen (Selbstzahler/Zusatzversicherung).",
+        "FR": "La vaccination maternelle VRS (Abrysvo, 32–36 SA, terme oct.–mars) EST couverte par l'AOS (ordonnance médicale requise en pharmacie pour grossesse). La vaccination VRS des adultes >=75 ans et groupes à risque adultes N'EST PAS couverte par l'AOS (à charge du patient/complémentaire).",
+        "IT": "La vaccinazione materna VRS (Abrysvo, 32–36 SG, parto ott.–mar.) È coperta dall'AOMS (prescrizione medica richiesta in farmacia per gravidanza). La vaccinazione VRS negli adulti >=75 anni e gruppi a rischio adulti NON è coperta dall'AOMS (a carico proprio/assicurazione complementare)."
+      }
+    },
+    {
+      "passage_id": "D03-P01",
+      "source_id": "D03",
+      "document_title": "Kommentar zu den Änderungen der KLV vom 09.06.2026 per 01.07.2026 und 01.01.2027",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "section": "Art. 4a Abs. 1 Bst. e & Abs. 1bis KLV: Impfungen in Apotheken ab 01.01.2027 und Ausnahmen mit ärztlicher Anordnung",
+      "tables_referenced": [],
+      "vaccine_ids": [
+        "influenza",
+        "covid19",
+        "fsme",
+        "herpes_zoster",
+        "dtpa",
+        "pneumococcal",
+        "meningococcal",
+        "rsv",
+        "mmr",
+        "varicella"
+      ],
+      "verbatim_de": "Ab dem 1. Januar 2027 können zugelassene Apothekerinnen und Apotheker prophylaktische Impfungen nach Art. 12a KLV samt Impfberatung bei Versicherten ab 16 Jahren ohne ärztliche Anordnung zulasten der OKP durchführen, sofern eine kantonale Bewilligung nach Art. 24 Abs. 3 HMG vorliegt. Gemäss Art. 4a Abs. 1bis KLV ist für die Kostenübernahme durch die OKP weiterhin eine ärztliche Anordnung erforderlich bei: 1) Versicherten mit Immunschwäche; 2) Versicherten mit unbekanntem Impfstatus (ohne Impfausweis/Dokumentation); 3) Schwangerschaft; 4) Lebendimpfstoffen (insbesondere bei der ersten Impfung); 5) postexpositionellen Impfungen (ausgenommen Tetanus-Prophylaxe nach Verletzungen bei vollständiger Grundimmunisierung); 6) Nachholimpfungen der Grundimmunisierung gegen Diphtherie, Tetanus und/oder Poliomyelitis; 7) Mpox-Impfung.",
+      "localized_summaries": {
+        "EN": "From 01.01.2027, authorised pharmacists may administer OKP-covered vaccinations without a physician order to insured persons aged >=16y within their canton's allowed vaccine list. Under Art. 4a para. 1bis KLV, a physician order is REQUIRED for OKP coverage in 7 situations: immunodeficiency, unknown vaccination status, pregnancy, live vaccines (especially first dose), non-tetanus post-exposure prophylaxis, primary catch-up of diphtheria/tetanus/polio, and mpox.",
+        "ES": "Desde el 01.01.2027, los farmacéuticos autorizados pueden administrar vacunas cubiertas por el OKP sin receta a mayores de 16 años según la lista cantonal. Según el Art. 4a apdo. 1bis KLV, se REQUIERE orden médica para cobertura OKP en 7 casos: inmunodepresión, estado vacunal desconocido, embarazo, vacunas vivas (especialmente 1.ª dosis), postexposición no tetánica, primovacunación de rescate D/T/Polio y mpox.",
+        "DE": "Ab 01.01.2027 dürfen berechtigte Apothekerinnen/Apotheker OKP-Impfungen bei Versicherten ab 16 J. im Rahmen der kantonalen Liste ohne ärztliche Anordnung abrechnen. Nach Art. 4a Abs. 1bis KLV braucht es für die OKP-Vergütung eine ärztliche Anordnung in 7 Fällen: Immunschwäche, unbekannter Impfstatus, Schwangerschaft, Lebendimpfstoffe (insb. 1. Dosis), Postexpositionsprophylaxe (ausser Tetanus bei vollständiger Grundimmunisierung), D/T/Polio-Grundimmunisierungs-Nachholimpfung und Mpox.",
+        "FR": "Dès le 01.01.2027, les pharmaciens autorisés peuvent effectuer sans ordonnance les vaccinations AOS dès 16 ans figurant sur la liste cantonale. Selon l'art. 4a al. 1bis OPAS, une ordonnance médicale reste REQUISE pour la prise en charge AOS dans 7 cas : immunodéficience, statut vaccinal inconnu, grossesse, vaccins vivants (surtout 1re dose), post-exposition hors tétanos avec base complète, rattrapage de primovaccination D/T/Polio et mpox.",
+        "IT": "Dal 01.01.2027 i farmacisti autorizzati possono eseguire senza prescrizione medica le vaccinazioni AOMS dai 16 anni incluse nella lista cantonale. Ai sensi dell'art. 4a cpv. 1bis OPre, la prescrizione medica resta OBBLIGATORIA per il rimborso AOMS in 7 casi: immunodeficienza, stato vaccinale sconosciuto, gravidanza, vaccini vivi (specie 1ª dose), post-esposizione eccetto tetano con ciclo di base completo, recupero primario D/T/Polio e mpox."
+      }
+    },
+    {
+      "passage_id": "D04-P01",
+      "source_id": "D04",
+      "document_title": "pharmaSuisse – Erlaubte Impfungen in der Apotheke nach Kantonen, Stand 11.11.2026",
+      "pages": [
+        1
+      ],
+      "section": "Kantonale Übersichtstabelle & Fussnoten (inkl. Fussnote 2 Polio nicht erlaubt in FR/VD)",
+      "tables_referenced": [
+        "Kantonsmatrix 26 Kantone"
+      ],
+      "vaccine_ids": [
+        "influenza",
+        "covid19",
+        "fsme",
+        "herpes_zoster",
+        "dtpa",
+        "pneumococcal",
+        "meningococcal",
+        "rsv"
+      ],
+      "verbatim_de": "Grün: Impfung ohne ärztliche Verschreibung ab 16 Jahren erlaubt; Gelb: nur Folgeimpfungen nach Erstimpfung durch Arzt/Ärztin erlaubt (GR, VD); Rot: in der Apotheke ohne Verschreibung nicht erlaubt. Fussnote 2 (FR, VD bei dTpa): Polio (IPV) nicht erlaubt. Hinweis Datenpaket (T01): Bei Abweichungen zwischen kantonalem Gesetzestext und pharmaSuisse-Übersicht geht der kantonale Erlass vor (NE: Herpes zoster erst ab 65 Jahren; Pneumokokken und Meningokokken nicht auf der kantonalen Liste).",
+      "localized_summaries": {
+        "EN": "pharmaSuisse maps pharmacy permissions across 26 cantons: green = allowed >=16y without prescription; yellow = follow-up doses only (GR, VD); red = not in cantonal list. Footnote 2 forbids Polio (IPV) combinations in FR and VD pharmacies. Where cantonal law differs (NE: shingles >=65y only; pneumococcal and meningococcal not in cantonal list), cantonal law prevails.",
+        "ES": "pharmaSuisse resume los permisos en los 26 cantones: verde = permitido >=16a sin receta; amarillo = solo dosis de seguimiento (GR, VD); rojo = no incluido. La nota 2 prohíbe Polio (IPV) en farmacias de FR y VD. Si la ley cantonal difiere (NE: zóster >=65a; neumococo y meningococo no incluidos), prevalece el texto cantonal.",
+        "DE": "pharmaSuisse zeigt die kantonalen Apotheken-Impfkompetenzen: Grün = erlaubt ab 16 J. ohne Rezept; Gelb = nur Folgeimpfungen (GR, VD); Rot = nicht auf kantonaler Liste. Fussnote 2: Polio (IPV) in FR und VD nicht erlaubt. Bei Widerspruch gilt das kantonale Recht (NE: Zoster erst ab 65 J.; Pneumokokken und Meningokokken nicht erlaubt).",
+        "FR": "pharmaSuisse récapitule les compétences des 26 cantons : vert = autorisé dès 16 ans sans ordonnance ; jaune = doses de suivi uniquement (GR, VD) ; rouge = hors liste cantonale. Note 2 : Polio (IPV) interdit en pharmacie dans FR et VD. En cas de divergence, le droit cantonal prévaut (NE : zona >=65 ans ; pneumocoques et méningocoques hors liste).",
+        "IT": "pharmaSuisse riassume i permessi nei 26 cantoni: verde = consentito >=16 anni senza ricetta; giallo = solo dosi successive (GR, VD); rosso = non nella lista cantonale. Nota 2: Polio (IPV) non consentito in FR e VD. In caso di divergenza prevale il testo cantonale (NE: zoster >=65 anni; pneumococco e meningococco non ammessi)."
+      }
+    },
+    {
+      "passage_id": "D05-P01",
+      "source_id": "D05",
+      "document_title": "BAG Bulletin 2026, 1, 36–88: Empfehlungen zur Impfung und Immunisierung gegen RSV (Update 2026)",
+      "pages": [
+        5,
+        6,
+        7,
+        10
+      ],
+      "section": "Empfehlungen Schwangerschaft & Ältere Erwachsene (>=75 Jahre / Risikogruppen) sowie Kostenübernahme",
+      "tables_referenced": [],
+      "vaccine_ids": [
+        "rsv"
+      ],
+      "verbatim_de": "Maternale Impfung: 1 Dosis des bivalenten RSV-Subunit-Impfstoffs (Abrysvo) für Schwangere zwischen 32 0/7 und 36 0/7 SSW bei errechnetem Geburtstermin zwischen Oktober und März (OKP-vergütet). Ältere Erwachsene und Risikogruppen: Ergänzende Impfung mit 1 Einzeldosis eines zugelassenen RSV-Impfstoffs (Abrysvo, Arexvy oder mResvia) vor Beginn der RSV-Saison (Herbst) für alle Personen ab 75 Jahren sowie Risikogruppenimpfung für Personen von 60–74 Jahren (bzw. 18–59 Jahren bei schwerer Immunschwäche) mit erhöhtem Risiko für einen schweren Verlauf. Kostenübernahme Erwachsene: Aktuell noch nicht durch die OKP vergütet (Prüfung hängig; Selbstzahler oder Zusatzversicherung).",
+      "localized_summaries": {
+        "EN": "RSV update (Sept 2026): 1 maternal Abrysvo dose at 32+0 to 36+0 GW (Oct–Mar due date) is recommended and OKP-covered. A single RSV vaccine dose is also clinically recommended for all adults >=75y and high-risk adults (60–74y / severely immunodeficient 18–59y), but adult RSV vaccination is NOT covered by OKP.",
+        "ES": "Actualización VRS (sept. 2026): 1 dosis materna de Abrysvo entre 32+0 y 36+0 SG (parto oct–mar) está recomendada y cubierta por el OKP. También se recomienda clínicamente 1 dosis única frente al VRS a todos los adultos >=75 años y adultos de alto riesgo, pero en adultos NO está cubierta por el OKP.",
+        "DE": "RSV-Update (Sept. 2026): 1 maternale Dosis Abrysvo in 32+0 bis 36+0 SSW (Geburtstermin Okt.–März) ist empfohlen und OKP-vergütet. Für alle Erwachsenen ab 75 J. sowie erwachsene Risikogruppen ist 1 RSV-Einzeldosis medizinisch empfohlen, aber aktuell NICHT durch die OKP vergütet.",
+        "FR": "Mise à jour VRS (sept. 2026) : 1 dose maternelle d'Abrysvo entre 32+0 et 36+0 SA (terme oct.–mars) est recommandée et remboursée par l'AOS. Une dose unique VRS est aussi médicalement recommandée dès 75 ans et chez les adultes à risque, mais N'EST PAS remboursée par l'AOS chez l'adulte.",
+        "IT": "Aggiornamento VRS (sett. 2026): 1 dose materna di Abrysvo tra 32+0 e 36+0 SG (parto ott.–mar.) è raccomandata e rimborsata dall'AOMS. Una singola dose VRS è raccomandata anche per tutti gli adulti >=75 anni e adulti a rischio, ma NON è rimborsata dall'AOMS negli adulti."
+      }
+    }
+  ]
+}

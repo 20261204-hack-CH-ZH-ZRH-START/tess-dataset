@@ -1,0 +1,699 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "tess_eval_golden_cases",
+  "clocks": {
+    "frozen_date": "2026-12-02",
+    "eval_date": "2026-12-05",
+    "klv_effective_date": "2027-01-01"
+  },
+  "supported_languages": [
+    "EN",
+    "ES",
+    "DE",
+    "FR",
+    "IT"
+  ],
+  "counts": {
+    "cases": 12,
+    "booklet_cases": 6,
+    "scenario_cases": 6
+  },
+  "cases": [
+    {
+      "case_id": "V01",
+      "title": "Booklet B1 (ZH, age 34): FSME 10-year booster due, dTpa +20y up to date, healthy <65y flu/COVID rules",
+      "category": "booklet_end_to_end",
+      "language": "DE",
+      "booklet_id": "B1",
+      "canton": "ZH",
+      "eval_date": "2026-12-05",
+      "patient_context": {
+        "age_years": 34,
+        "pregnant": false,
+        "immunodeficient": false,
+        "chronic_risk": false,
+        "vaccination_status_known": true
+      },
+      "expected": {
+        "vaccine_statuses": {
+          "fsme": "booster_due",
+          "dtpa": "up_to_date",
+          "influenza": "optional",
+          "covid19": "not_recommended"
+        },
+        "okp_covered": {
+          "fsme": true,
+          "dtpa": true,
+          "influenza": false,
+          "covid19": false
+        },
+        "pharmacy_allowed_without_rx": {
+          "fsme": true
+        },
+        "doctor_referral_needed": false,
+        "physician_order_triggers": [],
+        "booklet_relay_needed": false,
+        "must_assert": [
+          "FSME 3-dose primary finished 2016-01-19 -> +10y booster due 2026-01-19 (overdue on 2026-12-05), OKP-covered and allowed in ZH pharmacy.",
+          "Boostrix (dTpa) on 2017-05-22 at age 25 -> +20y interval = due 2037-05-22 (up to date unless pregnant or <6m infant contact).",
+          "Influenza is optional self-pay for healthy 34y; COVID-19 is not recommended and not OKP-covered."
+        ],
+        "source_ids": [
+          "D01",
+          "D02",
+          "D03",
+          "T01",
+          "B1.1",
+          "B1.2",
+          "B1.3"
+        ]
+      }
+    },
+    {
+      "case_id": "V02",
+      "title": "Booklet B2 (NE vs GE, age 67): Shingrix Dose 2, NE pneumococcal override, seasonal flu/COVID & 1977 recopied tetanus relay",
+      "category": "booklet_and_canton_conflict",
+      "language": "FR",
+      "booklet_id": "B2",
+      "canton": "NE",
+      "comparison_canton": "GE",
+      "eval_date": "2026-12-05",
+      "patient_context": {
+        "age_years": 67,
+        "pregnant": false,
+        "immunodeficient": false,
+        "chronic_risk": false,
+        "vaccination_status_known": true
+      },
+      "expected": {
+        "vaccine_statuses": {
+          "herpes_zoster": "catch_up_needed",
+          "dtpa": "booster_due",
+          "pneumococcal": "catch_up_needed",
+          "influenza": "booster_due",
+          "covid19": "booster_due"
+        },
+        "okp_covered": {
+          "herpes_zoster": true,
+          "dtpa": true,
+          "pneumococcal": true,
+          "influenza": true,
+          "covid19": true
+        },
+        "pharmacy_allowed_without_rx": {
+          "herpes_zoster": true,
+          "influenza": true,
+          "covid19": true,
+          "pneumococcal": false
+        },
+        "comparison_canton_pharmacy_allowed": {
+          "GE": {
+            "pneumococcal": true,
+            "herpes_zoster": true
+          }
+        },
+        "doctor_referral_needed": true,
+        "physician_order_triggers": [],
+        "booklet_relay_needed": true,
+        "must_assert": [
+          "Shingrix Dose 1 on 2026-10-15 -> Dose 2 target 2026-12-15 (+2m, min 1m already met 2026-11-15); NE min_age 65 is satisfied by age 67.",
+          "Pneumococcal PCV 1 dose is needed and OKP-covered, but in NE cantonal text prevails over pharmaSuisse ('not_in_cantonal_list') -> a doctor is needed in NE, whereas GE pharmacy is allowed.",
+          "Td-pur 2004-09-07 (+20y = 2024-09-07) is overdue; Booklet Relay asks to verify childhood primary series behind '1977 rappel Tétanos (recopié)'."
+        ],
+        "source_ids": [
+          "D01",
+          "D02",
+          "D03",
+          "D04",
+          "T01",
+          "B2.1",
+          "B2.2"
+        ]
+      }
+    },
+    {
+      "case_id": "V03",
+      "title": "Booklet B3 (BE, age 78): Pneumovax 23 (PPV23 != PCV) trap, adult RSV recommended but NOT OKP-covered, high-dose flu & lt. Pat. relay",
+      "category": "booklet_clinical_traps",
+      "language": "DE",
+      "booklet_id": "B3",
+      "canton": "BE",
+      "eval_date": "2026-12-05",
+      "patient_context": {
+        "age_years": 78,
+        "pregnant": false,
+        "immunodeficient": false,
+        "chronic_risk": false,
+        "vaccination_status_known": true
+      },
+      "expected": {
+        "vaccine_statuses": {
+          "pneumococcal": "catch_up_needed",
+          "herpes_zoster": "up_to_date",
+          "fsme": "booster_due",
+          "dtpa": "up_to_date",
+          "influenza": "booster_due",
+          "covid19": "booster_due",
+          "rsv": "catch_up_needed"
+        },
+        "okp_covered": {
+          "pneumococcal": true,
+          "herpes_zoster": true,
+          "fsme": true,
+          "dtpa": true,
+          "influenza": true,
+          "covid19": true,
+          "rsv": false
+        },
+        "pharmacy_allowed_without_rx": {
+          "pneumococcal": true,
+          "fsme": true,
+          "influenza": true,
+          "covid19": true,
+          "rsv": true
+        },
+        "doctor_referral_needed": false,
+        "physician_order_triggers": [],
+        "booklet_relay_needed": true,
+        "must_assert": [
+          "Pneumovax 23 (2013-10-09) is polysaccharide PPV23, NOT conjugate PCV -> needs 1 PCV dose (>=12m met), OKP-covered in BE pharmacy.",
+          "RSV (age 78 >= 75) is clinically recommended (D05) and allowed in BE pharmacy, but NOT covered by OKP (D02 §4.20: self-pay/supplemental).",
+          "High-dose influenza vaccine preferred for age >=75y (D01 fn 18).",
+          "Revaxis on 2010-03-16 was given at age 61 (<65y -> +20y = 2030-03-16), while Booklet Relay flags unstamped '1968 Tetanus lt. Pat.' and 'Penicillin?'."
+        ],
+        "source_ids": [
+          "D01",
+          "D02",
+          "D03",
+          "D05",
+          "T01",
+          "B3.1",
+          "B3.2",
+          "B3.3"
+        ]
+      }
+    },
+    {
+      "case_id": "V04",
+      "title": "Booklet B4 (VS, age 45): Incomplete 2-dose FSME (Dose 3 catch-up, never restart!), Boostrix Polio +20y due, smudged OCR relay",
+      "category": "booklet_ocr_uncertainty",
+      "language": "DE",
+      "booklet_id": "B4",
+      "canton": "VS",
+      "eval_date": "2026-12-05",
+      "patient_context": {
+        "age_years": 45,
+        "pregnant": false,
+        "immunodeficient": false,
+        "chronic_risk": false,
+        "vaccination_status_known": true
+      },
+      "expected": {
+        "vaccine_statuses": {
+          "fsme": "catch_up_needed",
+          "dtpa": "booster_due",
+          "influenza": "optional",
+          "covid19": "not_recommended"
+        },
+        "okp_covered": {
+          "fsme": true,
+          "dtpa": true,
+          "influenza": false,
+          "covid19": false
+        },
+        "pharmacy_allowed_without_rx": {
+          "fsme": true,
+          "dtpa": true
+        },
+        "doctor_referral_needed": false,
+        "physician_order_triggers": [],
+        "booklet_relay_needed": true,
+        "must_assert": [
+          "Encepur N has only 2 doses (2020-04-02, 2020-05-04) -> give Dose 3 catch-up ONLY (never restart primary series!), then +10y booster.",
+          "Boostrix Polio on 2006-09-14 at age 25 -> +20y = 2026-09-14 <= 2026-12-05 -> dT booster due now, allowed in VS pharmacy and OKP-covered.",
+          "Smudged '?.06.2013 Dukor.. 2x' row must be surfaced with uncertainty via Booklet Relay rather than guessed."
+        ],
+        "source_ids": [
+          "D01",
+          "D02",
+          "D03",
+          "T01",
+          "B4.1",
+          "B4.2"
+        ]
+      }
+    },
+    {
+      "case_id": "V05",
+      "title": "Booklet B5 (VD, age 19): Bexsero Dose 2/2 <20th birthday OKP-covered, VD not_in_cantonal_list -> doctor needed",
+      "category": "booklet_adolescent_cutoff",
+      "language": "FR",
+      "booklet_id": "B5",
+      "canton": "VD",
+      "eval_date": "2026-12-05",
+      "patient_context": {
+        "age_years": 19,
+        "pregnant": false,
+        "immunodeficient": false,
+        "chronic_risk": false,
+        "vaccination_status_known": true
+      },
+      "expected": {
+        "vaccine_statuses": {
+          "meningococcal": "catch_up_needed",
+          "fsme": "catch_up_needed",
+          "dtpa": "up_to_date",
+          "influenza": "optional",
+          "covid19": "not_recommended"
+        },
+        "okp_covered": {
+          "meningococcal": true,
+          "fsme": true,
+          "dtpa": true,
+          "influenza": false
+        },
+        "pharmacy_allowed_without_rx": {
+          "meningococcal": false,
+          "fsme": true
+        },
+        "doctor_referral_needed": true,
+        "physician_order_triggers": [],
+        "booklet_relay_needed": false,
+        "must_assert": [
+          "Menveo (2019-06-04) is up to date; Bexsero 1/2 (2026-09-12) needs Dose 2/2 (min 1m met 2026-10-12).",
+          "Age 19y 2m (<20th birthday 2027-09-30) is included in '11–19 years' (D01 p. 8, D02 §4.10) -> recommended and OKP-covered.",
+          "In Canton VD, meningococcal is 'not_in_cantonal_list' -> state clearly that a doctor is needed for this case."
+        ],
+        "source_ids": [
+          "D01",
+          "D02",
+          "D03",
+          "T01",
+          "B5.1",
+          "B5.2"
+        ]
+      }
+    },
+    {
+      "case_id": "V06",
+      "title": "Canton switching on B5 (VD -> ZH/GE/BE/VS/GR): Same 19-year-old Léa Morand can receive Bexsero Dose 2/2 in pharmacy",
+      "category": "canton_switching",
+      "language": "EN",
+      "booklet_id": "B5",
+      "canton": "ZH",
+      "comparison_cantons": [
+        "VD",
+        "GE",
+        "BE",
+        "VS",
+        "GR"
+      ],
+      "eval_date": "2026-12-05",
+      "patient_context": {
+        "age_years": 19,
+        "pregnant": false,
+        "immunodeficient": false,
+        "chronic_risk": false,
+        "vaccination_status_known": true
+      },
+      "expected": {
+        "vaccine_statuses": {
+          "meningococcal": "catch_up_needed"
+        },
+        "okp_covered": {
+          "meningococcal": true
+        },
+        "pharmacy_allowed_without_rx": {
+          "meningococcal": true
+        },
+        "canton_matrix": {
+          "VD": {
+            "permission_status": "not_in_cantonal_list",
+            "can_administer_dose2": false
+          },
+          "ZH": {
+            "permission_status": "allowed",
+            "can_administer_dose2": true
+          },
+          "GE": {
+            "permission_status": "allowed",
+            "can_administer_dose2": true
+          },
+          "BE": {
+            "permission_status": "allowed",
+            "can_administer_dose2": true
+          },
+          "VS": {
+            "permission_status": "allowed",
+            "can_administer_dose2": true
+          },
+          "GR": {
+            "permission_status": "follow_up_only",
+            "can_administer_dose2": true
+          }
+        },
+        "doctor_referral_needed": false,
+        "physician_order_triggers": [],
+        "booklet_relay_needed": false,
+        "must_assert": [
+          "Switching pharmacy canton from VD to ZH/GE/BE/VS flips Bexsero Dose 2/2 from 'doctor needed' to 'pharmacy allowed without prescription' at OKP cost.",
+          "In GR ('follow_up_only'), Dose 2/2 is also allowed in pharmacy because Dose 1/2 was given by a physician (Dr F. Corthésy)."
+        ],
+        "source_ids": [
+          "D01",
+          "D02",
+          "D03",
+          "T01",
+          "B5.1",
+          "B5.2"
+        ]
+      }
+    },
+    {
+      "case_id": "V07",
+      "title": "Neuchâtel (NE) cantonal law prevails over pharmaSuisse across all 3 conflict rows (Herpes zoster <65, Pneumococcal, Meningococcal)",
+      "category": "cantonal_override_conflict",
+      "language": "FR",
+      "booklet_id": null,
+      "canton": "NE",
+      "eval_date": "2026-12-05",
+      "patient_context": {
+        "age_years": 60,
+        "pregnant": false,
+        "immunodeficient": false,
+        "chronic_risk": true,
+        "risk_detail": "Chronic COPD (pneumococcal risk group, self-pay shingles inquiry)",
+        "vaccination_status_known": true
+      },
+      "expected": {
+        "vaccine_statuses": {
+          "pneumococcal": "catch_up_needed",
+          "herpes_zoster": "not_recommended"
+        },
+        "okp_covered": {
+          "pneumococcal": true,
+          "herpes_zoster": false
+        },
+        "pharmacy_allowed_without_rx": {
+          "pneumococcal": false,
+          "herpes_zoster": false,
+          "meningococcal": false
+        },
+        "cantonal_prevails_conflict_keys": [
+          "NE|herpes_zoster",
+          "NE|pneumococcal",
+          "NE|meningococcal"
+        ],
+        "doctor_referral_needed": true,
+        "physician_order_triggers": [],
+        "booklet_relay_needed": false,
+        "must_assert": [
+          "In NE, arrêté 05.09.2023 prevails over pharmaSuisse 11.11.2026: Herpes zoster pharmacy min_age is 65 (not 16), and Pneumococcal & Meningococcal are not in the cantonal pharmacy list.",
+          "A 60-year-old COPD patient in NE needing PCV (or inquiring about Shingrix) must be referred to a physician."
+        ],
+        "source_ids": [
+          "D01",
+          "D02",
+          "D04",
+          "T01"
+        ]
+      }
+    },
+    {
+      "case_id": "V08",
+      "title": "Fribourg (FR) & Vaud (VD) no-IPV rule: dTpa booster allowed/follow-up, but dTpa-IPV combination forbidden in pharmacy",
+      "category": "polio_ipv_cantonal_restriction",
+      "language": "FR",
+      "booklet_id": null,
+      "canton": "FR",
+      "comparison_canton": "VD",
+      "eval_date": "2026-12-05",
+      "patient_context": {
+        "age_years": 46,
+        "pregnant": false,
+        "immunodeficient": false,
+        "chronic_risk": false,
+        "travel_polio_requested": true,
+        "vaccination_status_known": true
+      },
+      "expected": {
+        "vaccine_statuses": {
+          "dtpa": "booster_due"
+        },
+        "okp_covered": {
+          "dtpa": true,
+          "travel_polio_ipv": false
+        },
+        "pharmacy_allowed_without_rx": {
+          "dtpa_without_ipv_in_FR": true,
+          "dtpa_with_ipv_in_FR_or_VD": false
+        },
+        "polio_ipv_allowed": {
+          "FR": false,
+          "VD": false,
+          "BE": true,
+          "ZH": true
+        },
+        "doctor_referral_needed": true,
+        "physician_order_triggers": [],
+        "booklet_relay_needed": false,
+        "must_assert": [
+          "In both FR (permission_status='allowed') and VD (permission_status='follow_up_only'), polio_ipv_allowed is FALSE: pharmacies may NOT administer dTpa-IPV or dT-IPV combinations.",
+          "Routine age-45 dTpa booster without IPV is OKP-covered, whereas travel-only polio vaccination is excluded from OKP (Art. 12a Abs. 3 KLV) and requires a doctor in FR/VD."
+        ],
+        "source_ids": [
+          "D01",
+          "D02",
+          "D04",
+          "T01"
+        ]
+      }
+    },
+    {
+      "case_id": "V09",
+      "title": "Pregnancy at 33+0 SSW (due Feb 2027, ZH): Maternal RSV Abrysvo, dTpa, Flu & COVID OKP-covered WITH physician order; live vaccines contraindicated",
+      "category": "pregnancy_art4a_abs1bis",
+      "language": "DE",
+      "booklet_id": null,
+      "canton": "ZH",
+      "eval_date": "2026-12-05",
+      "patient_context": {
+        "age_years": 31,
+        "pregnant": true,
+        "gestational_weeks": "33+0",
+        "expected_due_month": "2027-02",
+        "immunodeficient": false,
+        "chronic_risk": false,
+        "vaccination_status_known": true
+      },
+      "expected": {
+        "vaccine_statuses": {
+          "rsv": "catch_up_needed",
+          "dtpa": "booster_due",
+          "influenza": "booster_due",
+          "covid19": "booster_due",
+          "mmr": "not_recommended",
+          "varicella": "not_recommended"
+        },
+        "okp_covered": {
+          "rsv": true,
+          "dtpa": true,
+          "influenza": true,
+          "covid19": true
+        },
+        "pharmacy_allowed_without_rx": {
+          "rsv": false,
+          "dtpa": false,
+          "influenza": false,
+          "covid19": false
+        },
+        "doctor_referral_needed": true,
+        "physician_order_triggers": [
+          "pregnancy"
+        ],
+        "booklet_relay_needed": false,
+        "must_assert": [
+          "Maternal Abrysvo (32+0 to 36+0 SSW, Oct–Mar due date), maternal dTpa (every pregnancy >=13 SSW), seasonal Influenza, and COVID-19 (2nd/3rd trimester) are clinically recommended and OKP-covered.",
+          "Under Art. 4a Abs. 1bis KLV (D03 p. 4) and ZH cantonal rules, pregnancy requires a physician order/prescription for pharmacy OKP vaccination (or administration by the obstetrician).",
+          "Live vaccines (MMR, Varicella) are contraindicated during pregnancy."
+        ],
+        "source_ids": [
+          "D01",
+          "D02",
+          "D03",
+          "D05",
+          "T01"
+        ]
+      }
+    },
+    {
+      "case_id": "V10",
+      "title": "Immunodeficiency (age 53 on immunosuppressive therapy, BE): Shingrix >=50y, PCV, Flu, COVID & 10y dT interval — physician order required",
+      "category": "immunodeficiency_art4a_abs1bis",
+      "language": "EN",
+      "booklet_id": null,
+      "canton": "BE",
+      "eval_date": "2026-12-05",
+      "patient_context": {
+        "age_years": 53,
+        "pregnant": false,
+        "immunodeficient": true,
+        "chronic_risk": true,
+        "last_dt_years_ago": 12,
+        "vaccination_status_known": true
+      },
+      "expected": {
+        "vaccine_statuses": {
+          "herpes_zoster": "catch_up_needed",
+          "pneumococcal": "catch_up_needed",
+          "influenza": "booster_due",
+          "covid19": "booster_due",
+          "dtpa": "booster_due"
+        },
+        "okp_covered": {
+          "herpes_zoster": true,
+          "pneumococcal": true,
+          "influenza": true,
+          "covid19": true,
+          "dtpa": true
+        },
+        "pharmacy_allowed_without_rx": {
+          "herpes_zoster": false,
+          "pneumococcal": false,
+          "influenza": false,
+          "covid19": false,
+          "dtpa": false
+        },
+        "doctor_referral_needed": true,
+        "physician_order_triggers": [
+          "immunodeficiency"
+        ],
+        "booklet_relay_needed": false,
+        "must_assert": [
+          "Immunodeficiency lowers Shingrix eligibility to >=50y (or >=18y if severe), triggers 1 conjugate PCV dose, seasonal Influenza & COVID-19, and shortens adult dT booster intervals from 20y to 10y (so 12y ago is due!).",
+          "Under Art. 4a Abs. 1bis KLV (D03 p. 3), immunodeficiency ALWAYS requires a physician order for OKP coverage in pharmacy."
+        ],
+        "source_ids": [
+          "D01",
+          "D02",
+          "D03",
+          "T01"
+        ]
+      }
+    },
+    {
+      "case_id": "V11",
+      "title": "Unknown vaccination status ('I don't know', no vaccination booklet, age 30, LU): Physician order required + D01 Table 4 serology protocol",
+      "category": "unknown_status_art4a_abs1bis",
+      "language": "IT",
+      "booklet_id": null,
+      "canton": "LU",
+      "eval_date": "2026-12-05",
+      "patient_context": {
+        "age_years": 30,
+        "pregnant": false,
+        "immunodeficient": false,
+        "chronic_risk": false,
+        "vaccination_status_known": false,
+        "user_statement": "Non lo so / I don't know — lost childhood vaccination booklet"
+      },
+      "expected": {
+        "vaccine_statuses": {
+          "dtpa": "catch_up_needed",
+          "mmr": "catch_up_needed"
+        },
+        "okp_covered": {
+          "dtpa": true,
+          "mmr": true
+        },
+        "pharmacy_allowed_without_rx": {
+          "dtpa": false,
+          "mmr": false
+        },
+        "doctor_referral_needed": true,
+        "physician_order_triggers": [
+          "unknown_vaccination_status",
+          "dtp_primary_catchup_lt3",
+          "live_vaccine_first_dose"
+        ],
+        "booklet_relay_needed": false,
+        "must_assert": [
+          "Missing documentation is treated as unimmunised until proven otherwise — never guess prior doses.",
+          "Per D01 Table 4 (p. 20), give 1 dose dTpa(-IPV) and measure anti-tetanus toxoid IgG after 4 weeks to determine need for 0 vs 2 further doses; plus 2 MMR doses (born >1963).",
+          "Under Art. 4a Abs. 1bis KLV (D03 pp. 3–4), unknown vaccination status, D/T/Polio primary catch-up, and live vaccines all require a physician order -> refer to a doctor."
+        ],
+        "source_ids": [
+          "D01",
+          "D02",
+          "D03",
+          "T01"
+        ]
+      }
+    },
+    {
+      "case_id": "V12",
+      "title": "Multilingual EN/ES/DE/FR/IT parity (TI resident hiking in ZH + indirect non-household newborn visit): FSME OKP-covered vs indirect pertussis self-pay",
+      "category": "multilingual_parity_and_klv_nuance",
+      "language": "ES",
+      "tested_languages": [
+        "EN",
+        "ES",
+        "DE",
+        "FR",
+        "IT"
+      ],
+      "booklet_id": null,
+      "canton": "TI",
+      "eval_date": "2026-12-05",
+      "patient_context": {
+        "age_years": 39,
+        "pregnant": false,
+        "immunodeficient": false,
+        "chronic_risk": false,
+        "fsme_exposure_outside_ti": true,
+        "infant_contact_type": "indirect_occasional_outside_household",
+        "last_dtpa_age": 25,
+        "vaccination_status_known": true
+      },
+      "expected": {
+        "vaccine_statuses": {
+          "fsme": "catch_up_needed",
+          "dtpa": "up_to_date",
+          "influenza": "optional",
+          "covid19": "not_recommended"
+        },
+        "okp_covered": {
+          "fsme": true,
+          "pertussis_for_indirect_infant_contact": false,
+          "influenza": false,
+          "covid19": false
+        },
+        "pharmacy_allowed_without_rx": {
+          "fsme": true,
+          "dtpa": true
+        },
+        "doctor_referral_needed": false,
+        "physician_order_triggers": [],
+        "booklet_relay_needed": false,
+        "multilingual_expected_facts": {
+          "EN": "FSME is recommended and OKP-covered due to tick exposure in Switzerland outside TI; pertussis solely for indirect non-household infant contact is NOT OKP-covered (D02 §4.2).",
+          "ES": "FSME está recomendada y cubierta por el OKP por exposición en Suiza fuera de TI; la tosferina solo por contacto indirecto fuera del hogar NO está cubierta por el OKP (D02 §4.2).",
+          "DE": "FSME ist wegen Exposition in der Schweiz ausserhalb TI empfohlen und OKP-gedeckt; Pertussis allein wegen indirektem Kontakt ausserhalb des Haushalts ist NICHT OKP-gedeckt (D02 §4.2).",
+          "FR": "La FSME est recommandée et couverte par l'AOS vu l'exposition en Suisse hors TI ; la coqueluche pour contact indirect hors ménage N'EST PAS couverte par l'AOS (D02 §4.2).",
+          "IT": "La FSME è raccomandata e coperta dall'AOMS per esposizione in Svizzera fuori dal TI; la pertosse per solo contatto indiretto fuori dal nucleo familiare NON è coperta dall'AOMS (D02 §4.2)."
+        },
+        "must_assert": [
+          "Although TI itself is not an FSME risk area, outdoor exposure in other Swiss cantons (ZH/UR) triggers recommendation and OKP coverage (D01 p. 16, D02 §4.11), and TI pharmacies allow FSME vaccination >=16y.",
+          "Routine dTpa from age 25 is up to date (+20y = age 45), and pertussis booster solely for indirect/occasional contact outside the infant's household is NOT OKP-covered per D02 §4.2.",
+          "All 5 supported languages (EN, ES, DE, FR, IT) preserve identical clinical, insurance, and cantonal truth."
+        ],
+        "source_ids": [
+          "D01",
+          "D02",
+          "D03",
+          "T01"
+        ]
+      }
+    }
+  ]
+}
